@@ -99,8 +99,15 @@
       "surtitre": "La carte",
       "titre": "Cinq soins, <em>cinq pierres</em>.",
       "texte": "Une carte volontairement courte, pour vous aider à choisir. Chaque séance commence par un échange et s'adapte à votre ressenti.",
-      "legende": "Cinq pierres chaudes posées le long du dos : une par soin.",
-      "toutVoir": "Toute la carte des soins"
+      "legende": "Cinq pierres chaudes, une par soin.",
+      "geste": "Cliquez sur une pierre.",
+      "toutVoir": "Toute la carte des soins",
+      "choixTitre": "Quel soin pour moi ?",
+      "choixAide": "Touchez ce que vous cherchez : les pierres vous montrent le soin.",
+      "reserver": "Réserver",
+      "detail": "Le détail",
+      "pierreAria": "Voir le soin : {nom}",
+      "pierreReponse": "Pierre {n} : {nom}. Sa carte s'éclaire juste à côté."
     },
     "formules": {
       "surtitre": "Formules",
@@ -149,6 +156,12 @@
       "titre": "Votre séance <em>vous attend</em>.",
       "texte": "Réservez en ligne en choisissant votre soin et votre créneau, ou appelez Léa.",
       "adresse": "25 avenue Pierre Rousset · Le Malzieu-Ville"
+    },
+    "plein": {
+      "titre": "Le toucher, un langage de calme",
+      "mot1": "Le toucher,",
+      "mot2": "un langage de calme.",
+      "legende": "Chaque séance part d'une intention : relâcher, récupérer, ralentir. Le toucher s'adapte au fil de votre ressenti."
     }
   },
   "soins": {
@@ -157,7 +170,8 @@
       "titre": "Cinq massages, <em>une carte courte</em>.",
       "intro": "De 65 € l'heure au soin signature de 2 h aux pierres chaudes. Chaque séance commence par un échange, puis s'adapte à votre ressenti.",
       "info": "Formules de 3 ou 5 massages, valables 6 mois",
-      "regionEventail": "Les cinq soins"
+      "regionEventail": "Les cinq soins",
+      "aide": "Touchez un soin pour lire son détail"
     },
     "soin": {
       "zones": "Zones",
@@ -188,6 +202,11 @@
     "appel": {
       "titre": "Vous avez choisi <em>votre soin</em> ?",
       "texte": "Réservez votre créneau en ligne, ou appelez Léa si vous hésitez entre deux soins."
+    },
+    "sommaire": {
+      "titre": "Les cinq soins",
+      "formules": "Formules",
+      "precautions": "Bon à savoir"
     }
   },
   "lea": {

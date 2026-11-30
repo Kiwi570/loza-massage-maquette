@@ -26,7 +26,16 @@ export default (c) => html`
       </a>
     </li>`)}
   </ul>
+  <p class="eventail-aide" data-anime>${c.t('soins.ouv.aide')} <span aria-hidden="true">↓</span></p>
 </section>
+
+<nav class="soins-sommaire" data-sommaire aria-label="${c.s('soins.sommaire.titre')}">
+  <ul>
+    ${c.donnees.soins.map((s) => html`<li><a href="#${s.cle}">${s.court}</a></li>`)}
+    <li><a href="#formules">${c.t('soins.sommaire.formules')}</a></li>
+    <li><a href="#precautions">${c.t('soins.sommaire.precautions')}</a></li>
+  </ul>
+</nav>
 
 ${c.donnees.soins.map((s, i) => html`<section class="soin ${i % 2 ? 'soin--inverse' : ''} ${i === 2 ? 'fond-sable' : ''}" id="${s.cle}">
   <div class="conteneur soin-grille">

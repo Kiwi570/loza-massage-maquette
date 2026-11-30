@@ -78,23 +78,33 @@ export default (c) => html`
 <section class="pierres" id="soins">
   <div class="conteneur pierres-grille">
     <div class="pierres-colonne">
-      <div class="pierres-visuel" data-effet="cinq-pierres">
+      <div class="pierres-visuel" data-effet="cinq-pierres" data-grille="manipuler">
         ${c.media({ nom: 'pierres-dos', alt: c.donnees.images['pierres-dos'].alt, classe: 'pierres-photo', ratio: '2 / 3', sizes: '(max-width: 760px) 92vw, 40vw' })}
         ${PIERRES.map((p, i) => html`<span class="pierre-lueur" data-pierre="${i}" style="--x:${p.x}%;--y:${p.y}%;--l:${p.l}%;--h:${p.h}%" aria-hidden="true"></span>`)}
+        ${PIERRES.map((p, i) => html`<button type="button" class="pierre-bouton" data-pierre="${i}" style="--x:${p.x}%;--y:${p.y}%;--l:${p.l}%;--h:${p.h}%" aria-label="${c.s('accueil.pierres.pierreAria', { nom: c.donnees.soins[i].nom })}"></button>`)}
       </div>
-      <p class="pierres-legende masque-ecran-bas">${c.t('accueil.pierres.legende')}</p>
+      <p class="pierres-legende masque-ecran-bas">${c.t('accueil.pierres.legende')} <span class="pierres-geste">${c.t('accueil.pierres.geste')}</span></p>
     </div>
     <div class="pierres-liste">
       <p class="surtitre" data-anime>${c.t('accueil.pierres.surtitre')}</p>
       <h2 class="titre-section" data-anime="lignes">${c.tb('accueil.pierres.titre')}</h2>
       <p class="pierres-intro" data-anime>${c.t('accueil.pierres.texte')}</p>
+      <div class="choix-soin" role="group" aria-labelledby="choix-soin-titre" data-anime>
+        <p class="choix-soin-titre" id="choix-soin-titre">${c.t('accueil.pierres.choixTitre')}</p>
+        <div class="choix-soin-boutons">
+          ${c.donnees.intentions.map((x) => html`<button type="button" class="choix-soin-bouton" aria-pressed="false" data-intention="${x.cle}" data-soins="${x.soins.join(' ')}" data-reponse="${x.reponse}">${x.libelle}</button>`)}
+        </div>
+        <p class="choix-soin-reponse" aria-live="polite" data-choix-reponse data-defaut="${c.s('accueil.pierres.choixAide')}" data-modele-pierre="${c.s('accueil.pierres.pierreReponse', { n: '{n}', nom: '{nom}' })}">${c.t('accueil.pierres.choixAide')}</p>
+      </div>
       <ol class="soins-cartes">
-        ${c.donnees.soins.map((s, i) => html`<li class="soin-carte" data-pierre="${i}">
-          <div class="soin-carte-tete">${galet('galet--carte')}<span class="soin-carte-num">0${i + 1}</span></div>
-          <h3 class="soin-carte-nom">${s.nom}</h3>
-          <p class="soin-carte-accroche">${s.accroche}</p>
-          <ul class="soin-carte-durees">${s.durees.map((d) => html`<li><span>${d.d}</span> <strong data-prix>${euros(d.prix)}</strong></li>`)}</ul>
-          ${c.lien('soins', { ancre: s.cle, classe: 'lien-fleche', texte: c.t('commun.detailSoin') })}
+        ${c.donnees.soins.map((s, i) => html`<li class="soin-carte" data-pierre="${i}" data-soin="${s.cle}">
+          <div class="soin-carte-tete"><span class="soin-carte-num">0${i + 1}</span>${galet('galet--carte')}</div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">${s.nom}</h3>
+            <p class="soin-carte-accroche">${s.accroche}</p>
+            <ul class="soin-carte-durees">${s.durees.map((d) => html`<li><span>${d.d}</span> <strong data-prix>${euros(d.prix)}</strong></li>`)}</ul>
+            <p class="soin-carte-actions">${reserver(c, { classe: 'lien-fleche lien-fleche--reserver', texte: c.t('accueil.pierres.reserver') })}${c.lien('soins', { ancre: s.cle, classe: 'lien-fleche lien-fleche--doux', texte: c.t('accueil.pierres.detail') })}</p>
+          </div>
         </li>`)}
       </ol>
       <p>${c.lien('soins', { classe: 'bouton bouton--contour', texte: c.t('accueil.pierres.toutVoir') })}</p>
@@ -111,6 +121,15 @@ export default (c) => html`
       ${c.media({ nom: 'grok/pierres-formules', alt: '', classe: 'formules-image', ratio: '4 / 5', sizes: '(max-width: 760px) 60vw, 300px', attrs: 'data-fx="parallaxe" data-fx-force="10"' })}
     </div>
     ${formules(c)}
+  </div>
+</section>
+
+<section class="plein" id="toucher" data-fx="plein-ecran" data-fx-depart="inset(16% 18% 16% 18% round 28px)">
+  <div class="plein-cadre" data-collant>
+    ${c.media({ nom: 'plein-pierres', alt: c.donnees.images['plein-pierres'].alt, classe: 'plein-media', sizes: '100vw', cadrage: '40% 50%', cadrageMobile: '50% 45%' })}
+    <h2 class="visuellement-cache">${c.t('accueil.plein.titre')}</h2>
+    <p class="plein-mots" aria-hidden="true" data-audit-ignorer><span data-fx-ecarte="g">${c.t('accueil.plein.mot1')}</span> <span data-fx-ecarte="d">${c.t('accueil.plein.mot2')}</span></p>
+    <p class="plein-legende" data-fx-apres>${c.t('accueil.plein.legende')}</p>
   </div>
 </section>
 

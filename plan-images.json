@@ -1,315 +1,338 @@
 [
-  {
-    "source": "recu/logo.png",
-    "nom": "logo",
-    "role": "logo",
-    "alt": "Loza, entre pierre et peau"
-  },
-  {
-    "source": "recu/logo-clair.png",
-    "nom": "logo-clair",
-    "role": "logo",
-    "alt": "Loza, massage bien-être depuis 2025"
-  },
-  {
-    "source": "recu/seance-massage-kansa-wand.jpg",
-    "nom": "ouverture-kansa",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "mobile": "4:5",
-    "beaute": 5,
-    "page": "accueil",
-    "alt": "Léa passe le Kansa Wand en cuivre sur le front d'une cliente, yeux fermés"
-  },
-  {
-    "source": "recu/palo-santo-feu.jpg",
-    "nom": "palo-santo",
-    "role": "galerie",
-    "ratio": "1:1",
-    "largeurs": [
-      400,
-      640,
-      960
-    ],
-    "beaute": 4,
-    "alt": "Bâton de Palo Santo qui fume dans une coupelle, lumière de fin de journée"
-  },
-  {
-    "source": "recu/massages-visage-corps.jpg",
-    "nom": "pierres-dos",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 5,
-    "page": "soins",
-    "alt": "Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté"
-  },
-  {
-    "source": "recu/rencontre-fondatrice.jpg",
-    "nom": "lea-portrait",
-    "role": "portrait",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 4,
-    "page": "lea-et-le-cabinet",
-    "alt": "Portrait de Léa, praticienne de Loza Massage, dans son cabinet"
-  },
-  {
-    "source": "recu/massages-visage-corps-2.jpg",
-    "nom": "lea-etirement",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 4,
-    "alt": "Léa étire la jambe d'un client devant le papier peint terrazzo du cabinet"
-  },
-  {
-    "source": "recu/experience-loza-massage-accueil-2.jpg",
-    "nom": "seance-accueil",
-    "role": "galerie",
-    "ratio": "3:2",
-    "largeurs": [
-      640,
-      960,
-      1600
-    ],
-    "beaute": 4,
-    "alt": "Une cliente remplit le questionnaire d'accueil avant sa première séance"
-  },
-  {
-    "source": "recu/massages-visage-corps-4.jpg",
-    "nom": "seance-soin",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 4,
-    "alt": "Mains qui massent la cuisse, linge beige et plaid"
-  },
-  {
-    "source": "recu/lieu-imagine-ressource-corps.jpg",
-    "nom": "lampe",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "mobile": "4:5",
-    "beaute": 4,
-    "page": "contact",
-    "alt": "Lampe allumée sur la table de chevet du cabinet"
-  },
-  {
-    "source": "recu/carte-cadeau-vous-attends.jpg",
-    "nom": "theiere",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800
-    ],
-    "beaute": 3,
-    "alt": "Théière et carafe d'eau sur un guéridon, pour le temps calme après la séance"
-  },
-  {
-    "source": "recu/decouvrez-cures-formules.jpg",
-    "nom": "bon-cadeau",
-    "role": "galerie",
-    "ratio": "3:2",
-    "largeurs": [
-      640,
-      960,
-      1600
-    ],
-    "mobile": "4:5",
-    "beaute": 4,
-    "page": "offrir",
-    "alt": "Bon cadeau Loza Massage posé entre deux bougies allumées"
-  },
-  {
-    "source": "recu/experience-loza-massage-accueil.jpg",
-    "nom": "lea-coffret",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800
-    ],
-    "beaute": 3,
-    "alt": "Léa ouvre un coffret au cabinet, en souriant"
-  },
-  {
-    "source": "recu/massage-relaxant-malzieu-ville.jpg",
-    "nom": "soin-relaxant",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 4,
-    "alt": "Massage du cuir chevelu, la cliente allongée, yeux fermés"
-  },
-  {
-    "source": "recu/seance-massage-relaxant-decortiquee.jpg",
-    "nom": "soin-sportif",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 4,
-    "alt": "Léa travaille la jambe pliée d'un client, serviette sur l'épaule"
-  },
-  {
-    "source": "recu/massages-visage-corps-3.jpg",
-    "nom": "soin-kansa",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 5,
-    "alt": "Kansa Wand en bois et cuivre posé sur le front, l'autre main sur la tempe"
-  },
-  {
-    "source": "recu/massages-visage-corps-5.jpg",
-    "nom": "soin-drainage",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "beaute": 3,
-    "alt": "Léa tient la main et le bras d'une cliente, gestes lents et légers"
-  },
-  {
-    "source": "recu/seance-drainage-decortiquee-etape.jpg",
-    "nom": "lea-echange",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800
-    ],
-    "beaute": 3,
-    "alt": "Léa explique le déroulé d'une séance, assise à son bureau"
-  },
-  {
-    "source": "recu/recuperation-musculaire-preparation.jpg",
-    "nom": "lea-mains",
-    "role": "galerie",
-    "ratio": "2:3",
-    "largeurs": [
-      480,
-      800
-    ],
-    "beaute": 3,
-    "alt": "Mains de Léa sur le mollet, avant-bras tatoués"
-  },
-  {
-    "source": "recu/cabinet-loza-massage-malzieu.jpg",
-    "nom": "brosse",
-    "role": "vignette",
-    "ratio": "2:3",
-    "largeurs": [
-      400,
-      640
-    ],
-    "beaute": 3,
-    "alt": "Brosse de soin posée sur un drap blanc, ombres de feuillage"
-  },
-  {
-    "source": "recu/grok/pierres-appel.jpg",
-    "source_mobile": "recu/grok/pierres-appel-mobile.jpg",
-    "nom": "grok/pierres-appel",
-    "role": "section-fond",
-    "ratio": "16:9",
-    "mobile": "9:16",
-    "zone_texte": "gauche",
-    "page": "Accueil et toutes les pages",
-    "emplacement": "appel final (fond)",
-    "priorite": "Indispensable",
-    "alt": "Pierres de basalte chaudes sur un linge de lin, une fine vapeur",
-    "consigne_scene": "Close view of seven smooth matte black basalt massage stones laid in a gentle curve on a folded raw linen towel, a thin wisp of steam rising from the warm stones, a small sprig of dried olive leaves beside them, deep warm shadows all around the stones, plain dark background, low golden lamp light",
-    "beaute": 5
-  },
-  {
-    "source": "recu/grok/pierres-formules.jpg",
-    "nom": "grok/pierres-formules",
-    "role": "produit",
-    "ratio": "4:5",
-    "largeurs": [
-      480,
-      800
-    ],
-    "page": "Accueil et Les soins",
-    "emplacement": "formules (cartes de 3 ou 5 massages)",
-    "priorite": "Conseillée",
-    "alt": "Cinq galets de basalte empilés sur un lin couleur sable",
-    "consigne_scene": "Top-down view of five smooth matte black basalt stones of decreasing size stacked into a small balanced cairn on sand-colored raw linen, soft warm side light from the left, gentle shadows, generous calm empty linen all around",
-    "beaute": 4
-  },
-  {
-    "source": "recu/grok/margeride.jpg",
-    "source_mobile": "recu/grok/margeride-mobile.jpg",
-    "nom": "grok/margeride",
-    "role": "section-fond",
-    "ratio": "16:9",
-    "mobile": "9:16",
-    "zone_texte": "haut",
-    "page": "Contact",
-    "emplacement": "venir au cabinet (bandeau)",
-    "priorite": "Conseillée",
-    "alt": "Plateau de granit en fin d'automne, rochers ronds et pins dans la brume",
-    "consigne_scene": "View of a high granite plateau of central France in late autumn: rounded grey granite boulders scattered in tawny golden grass, dark scots pine woods on gentle rolling hills, soft mist lying in the low hollows, pale warm evening sky, quiet and empty, only gentle rolling uplands: no alpine peaks, no lake, no sea, no village, no road, no tropical vegetation, no linen, no massage stones",
-    "beaute": 5
-  },
-  {
-    "source": "recu/grok/galet-404.jpg",
-    "nom": "grok/galet-404",
-    "role": "section-fond",
-    "gabarit": "404",
-    "ratio": "4:5",
-    "largeurs": [
-      480,
-      800,
-      1200
-    ],
-    "page": "404",
-    "emplacement": "image de la page introuvable",
-    "priorite": "Conseillée",
-    "alt": "Un galet noir seul sur un grand drap de lin",
-    "consigne_scene": "A single smooth matte black basalt pebble resting alone on a wide pale linen sheet, one dried olive leaf beside it, soft warm window light from the left, a lot of calm empty space around it, minimal and peaceful",
-    "beaute": 4
-  }
+ {
+  "source": "recu/logo.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Loza, entre pierre et peau"
+ },
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Loza, massage bien-être depuis 2025"
+ },
+ {
+  "source": "recu/seance-massage-kansa-wand.jpg",
+  "nom": "ouverture-kansa",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "mobile": "4:5",
+  "beaute": 5,
+  "page": "accueil",
+  "alt": "Léa passe le Kansa Wand en cuivre sur le front d'une cliente, yeux fermés"
+ },
+ {
+  "source": "recu/palo-santo-feu.jpg",
+  "nom": "palo-santo",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   400,
+   640,
+   960
+  ],
+  "beaute": 4,
+  "alt": "Bâton de Palo Santo qui fume dans une coupelle, lumière de fin de journée"
+ },
+ {
+  "source": "recu/massages-visage-corps.jpg",
+  "nom": "pierres-dos",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "page": "soins",
+  "alt": "Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté"
+ },
+ {
+  "source": "recu/rencontre-fondatrice.jpg",
+  "nom": "lea-portrait",
+  "role": "portrait",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "page": "lea-et-le-cabinet",
+  "alt": "Portrait de Léa, praticienne de Loza Massage, dans son cabinet"
+ },
+ {
+  "source": "recu/massages-visage-corps-2.jpg",
+  "nom": "lea-etirement",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Léa étire la jambe d'un client devant le papier peint terrazzo du cabinet"
+ },
+ {
+  "source": "recu/experience-loza-massage-accueil-2.jpg",
+  "nom": "seance-accueil",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1600
+  ],
+  "beaute": 4,
+  "alt": "Une cliente remplit le questionnaire d'accueil avant sa première séance"
+ },
+ {
+  "source": "recu/massages-visage-corps-4.jpg",
+  "nom": "seance-soin",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Mains qui massent la cuisse, linge beige et plaid"
+ },
+ {
+  "source": "recu/lieu-imagine-ressource-corps.jpg",
+  "nom": "lampe",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "page": "contact",
+  "alt": "Lampe allumée sur la table de chevet du cabinet"
+ },
+ {
+  "source": "recu/carte-cadeau-vous-attends.jpg",
+  "nom": "theiere",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Théière et carafe d'eau sur un guéridon, pour le temps calme après la séance"
+ },
+ {
+  "source": "recu/decouvrez-cures-formules.jpg",
+  "nom": "bon-cadeau",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1600
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "page": "offrir",
+  "alt": "Bon cadeau Loza Massage posé entre deux bougies allumées"
+ },
+ {
+  "source": "recu/experience-loza-massage-accueil.jpg",
+  "nom": "lea-coffret",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Léa ouvre un coffret au cabinet, en souriant"
+ },
+ {
+  "source": "recu/pierres-mains-1960.jpg",
+  "nom": "plein-pierres",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   40,
+   45
+  ],
+  "cadrage_mobile": [
+   30,
+   50
+  ],
+  "beaute": 5,
+  "note": "source : soins-massages-bien-etre.jpg rééchantillonnée à 1960 px (Lanczos) ; nette à 100 %, compression invisible à l'œil",
+  "alt": "Deux pierres chaudes tenues à plat sur le dos, sous les mains de Léa"
+ },
+ {
+  "source": "recu/massage-relaxant-malzieu-ville.jpg",
+  "nom": "soin-relaxant",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Massage du cuir chevelu, la cliente allongée, yeux fermés"
+ },
+ {
+  "source": "recu/seance-massage-relaxant-decortiquee.jpg",
+  "nom": "soin-sportif",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Léa travaille la jambe pliée d'un client, serviette sur l'épaule"
+ },
+ {
+  "source": "recu/massages-visage-corps-3.jpg",
+  "nom": "soin-kansa",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 5,
+  "alt": "Kansa Wand en bois et cuivre posé sur le front, l'autre main sur la tempe"
+ },
+ {
+  "source": "recu/massages-visage-corps-5.jpg",
+  "nom": "soin-drainage",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Léa tient la main et le bras d'une cliente, gestes lents et légers"
+ },
+ {
+  "source": "recu/seance-drainage-decortiquee-etape.jpg",
+  "nom": "lea-echange",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Léa explique le déroulé d'une séance, assise à son bureau"
+ },
+ {
+  "source": "recu/recuperation-musculaire-preparation.jpg",
+  "nom": "lea-mains",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Mains de Léa sur le mollet, avant-bras tatoués"
+ },
+ {
+  "source": "recu/cabinet-loza-massage-malzieu.jpg",
+  "nom": "brosse",
+  "role": "vignette",
+  "ratio": "2:3",
+  "largeurs": [
+   400,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Brosse de soin posée sur un drap blanc, ombres de feuillage"
+ },
+ {
+  "source": "recu/grok/pierres-appel.jpg",
+  "source_mobile": "recu/grok/pierres-appel-mobile.jpg",
+  "nom": "grok/pierres-appel",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil et toutes les pages",
+  "emplacement": "appel final (fond)",
+  "priorite": "Indispensable",
+  "alt": "Pierres de basalte chaudes sur un linge de lin, une fine vapeur",
+  "consigne_scene": "Close view of seven smooth matte black basalt massage stones laid in a gentle curve on a folded raw linen towel, a thin wisp of steam rising from the warm stones, a small sprig of dried olive leaves beside them, deep warm shadows all around the stones, plain dark background, low golden lamp light",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/pierres-formules.jpg",
+  "nom": "grok/pierres-formules",
+  "role": "produit",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "page": "Accueil et Les soins",
+  "emplacement": "formules (cartes de 3 ou 5 massages)",
+  "priorite": "Conseillée",
+  "alt": "Cinq galets de basalte empilés sur un lin couleur sable",
+  "consigne_scene": "Top-down view of five smooth matte black basalt stones of decreasing size stacked into a small balanced cairn on sand-colored raw linen, soft warm side light from the left, gentle shadows, generous calm empty linen all around",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/margeride.jpg",
+  "source_mobile": "recu/grok/margeride-mobile.jpg",
+  "nom": "grok/margeride",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Contact",
+  "emplacement": "venir au cabinet (bandeau)",
+  "priorite": "Conseillée",
+  "alt": "Plateau de granit en fin d'automne, rochers ronds et pins dans la brume",
+  "consigne_scene": "View of a high granite plateau of central France in late autumn: rounded grey granite boulders scattered in tawny golden grass, dark scots pine woods on gentle rolling hills, soft mist lying in the low hollows, pale warm evening sky, quiet and empty, only gentle rolling uplands: no alpine peaks, no lake, no sea, no village, no road, no tropical vegetation, no linen, no massage stones",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/galet-404.jpg",
+  "nom": "grok/galet-404",
+  "role": "section-fond",
+  "gabarit": "404",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "404",
+  "emplacement": "image de la page introuvable",
+  "priorite": "Conseillée",
+  "alt": "Un galet noir seul sur un grand drap de lin",
+  "consigne_scene": "A single smooth matte black basalt pebble resting alone on a wide pale linen sheet, one dried olive leaf beside it, soft warm window light from the left, a lot of calm empty space around it, minimal and peaceful",
+  "beaute": 4
+ }
 ]

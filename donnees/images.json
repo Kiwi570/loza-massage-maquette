@@ -875,6 +875,88 @@
     },
     "media": "c.media({ nom: 'lea-coffret', alt: \"Léa ouvre un coffret au cabinet, en souriant\", cadrage: '90% 16%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
   },
+  "plein-pierres": {
+    "nom": "plein-pierres",
+    "source": "recu/pierres-mains-1960.jpg",
+    "role": "section-fond",
+    "alt": "Deux pierres chaudes tenues à plat sur le dos, sous les mains de Léa",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "2960cc503637ff19",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 36,
+      "width": 1960,
+      "height": 1103,
+      "source": [
+        1960,
+        1306
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plein-pierres-960.webp",
+      "plein-pierres-1280.webp",
+      "plein-pierres-1920.webp",
+      "plein-pierres-mobile-640.webp",
+      "plein-pierres-mobile-1080.webp"
+    ],
+    "poids": {
+      "plein-pierres-960.webp": 19568,
+      "plein-pierres-1280.webp": 28000,
+      "plein-pierres-1920.webp": 46558,
+      "plein-pierres-mobile-640.webp": 19844,
+      "plein-pierres-mobile-1080.webp": 38442
+    },
+    "media": "c.media({ nom: 'plein-pierres', alt: \"Deux pierres chaudes tenues à plat sur le dos, sous les mains de Léa\", cadrage: '40% 50%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
   "soin-relaxant": {
     "nom": "soin-relaxant",
     "source": "recu/massage-relaxant-malzieu-ville.jpg",

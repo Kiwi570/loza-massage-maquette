@@ -1,4 +1,4 @@
-# Loza Massage · maquette v1
+# Loza Massage · maquette v2
 
 Maquette du futur site de **Loza Massage** (Léa, massages bien-être au Malzieu-Ville, Lozère).
 Direction « Entre pierre et peau » : fond lin, sable, espresso et caramel du logo ; Instrument Serif et Jost ; les vraies photos de la séance de Léa.
@@ -8,7 +8,7 @@ Direction « Entre pierre et peau » : fond lin, sable, espresso et caramel du l
 
 ## Pages
 Accueil · Les soins · Léa et le cabinet · Offrir (bon cadeau) · Contact (réserver, écrire, venir) · 404.
-Non reprises en v1 (disponibles en v2) : le blog (3 articles), une fiche séparée par soin, les CGV.
+Non reprises pour l'instant : le blog (3 articles), une fiche séparée par soin, les CGV.
 
 ## Ce que le client doit fournir (à compléter)
 | Élément | Où | État |

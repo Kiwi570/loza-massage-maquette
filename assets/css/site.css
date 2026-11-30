@@ -130,7 +130,7 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .ouv-an
 /* Les cinq pierres */
 .pierres { padding-block: var(--section); }
 .pierres-grille { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
-.pierres-colonne { position: sticky; top: calc(var(--entete-h) + 24px); display: grid; gap: 40px; justify-items: center; }
+.pierres-colonne { position: sticky; top: calc(var(--entete-h) + 24px); display: grid; gap: 18px; justify-items: center; }
 .pierres-visuel { position: relative; aspect-ratio: 2 / 3; height: min(calc(100svh - var(--entete-h) - 96px), 780px); max-width: 100%; }
 .pierres-photo { position: absolute; inset: 0; border-radius: var(--rayon); }
 .pierre-lueur { position: absolute; left: calc(var(--x) - var(--l) / 2); top: calc(var(--y) - var(--h) / 2); width: var(--l); height: var(--h); border-radius: 50%; pointer-events: none;
@@ -142,17 +142,40 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .ouv-an
 .pierre-lueur.active::after { opacity: 1; }
 .pierres-legende { margin: 0; font-size: .9rem; color: var(--texte-doux); text-align: center; }
 .pierres-intro { max-width: 34em; color: var(--texte-doux); }
-.soins-cartes { list-style: none; margin: 32px 0; padding: 0; display: grid; gap: 16px; }
-.soin-carte { position: relative; padding: clamp(20px, 2.4vw, 30px); border-radius: 18px; background: var(--carte); border: 1px solid color-mix(in srgb, var(--texte) 10%, var(--fond));
-  transition: border-color .5s var(--courbe), box-shadow .5s var(--courbe); }
-.soin-carte.est-active { border-color: color-mix(in srgb, var(--caramel) 55%, var(--fond)); box-shadow: 0 18px 40px -24px rgba(142, 87, 38, .45); }
-.soin-carte-tete { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
-.soin-carte-num { font: italic 400 1.6rem/1 var(--police-titres); color: var(--accent-texte); }
-.soin-carte-nom { margin: 0 0 .25em; font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
-.soin-carte-accroche { color: var(--texte-doux); margin-bottom: .8em; }
-.soin-carte-durees { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; padding: 0; }
-.soin-carte-durees li { display: inline-flex; align-items: baseline; gap: .5em; padding: .35em .9em; border-radius: 999px; background: var(--lin); border: 1px solid color-mix(in srgb, var(--texte) 10%, var(--fond)); font-size: .95rem; }
-.soin-carte-durees strong { font-weight: 500; white-space: nowrap; }
+/* Quel soin pour moi ? : quatre intentions, les pierres répondent. */
+.choix-soin { margin: 28px 0 8px; padding: 22px 24px; border-radius: 20px; background: var(--sable); }
+.choix-soin-titre { margin: 0 0 12px; font: 400 clamp(1.5rem, 1.3rem + .8vw, 2rem)/1.15 var(--police-titres); }
+.choix-soin-boutons { display: flex; flex-wrap: wrap; gap: 8px; }
+.choix-soin-bouton { min-height: 46px; padding: .55em 1.1em; border-radius: 999px; border: 1.5px solid color-mix(in srgb, var(--texte) 35%, var(--sable)); background: var(--lin); color: var(--texte); font-weight: 500; transition: transform .3s var(--courbe), box-shadow .3s var(--courbe); }
+.choix-soin-bouton:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -14px rgba(42, 32, 26, .6); }
+.choix-soin-bouton[aria-pressed="true"] { background: var(--espresso); border-color: var(--espresso); color: var(--creme); }
+.choix-soin-reponse { margin: 14px 0 0; min-height: 3.2em; color: var(--texte); }
+.pierres.en-choix .soin-carte:not(.est-choisie) { opacity: .5; }
+.pierres.en-choix .soin-carte:not(.est-choisie)::before { transform: scaleY(0); }
+.soin-carte { transition: opacity .5s var(--courbe); }
+.pierre-bouton[aria-pressed="true"] { box-shadow: 0 0 0 2px rgba(255, 214, 160, .95); }
+
+/* Pierres à toucher sur la photo (souris seulement : sur écran tactile, les intentions font le même travail). */
+.pierre-bouton { position: absolute; left: calc(var(--x) - var(--l) / 2); top: calc(var(--y) - var(--h) / 2); width: var(--l); height: var(--h); padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.pierre-bouton:hover, .pierre-bouton:focus-visible { box-shadow: 0 0 0 2px rgba(255, 214, 160, .9), 0 0 24px 6px rgba(240, 130, 60, .45); }
+@media (hover: none), (pointer: coarse) { .pierre-bouton, .pierres-geste { display: none; } }
+
+/* Cartes de soins allégées : des filets, plus de cadres ; la carte choisie s'éclaire. */
+.soins-cartes { list-style: none; margin: 18px 0 32px; padding: 0; border-bottom: 1px solid var(--ligne); }
+.soin-carte { position: relative; display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); column-gap: 18px; padding: 24px 0 22px; border-top: 1px solid var(--ligne); }
+.soin-carte::before { content: ''; position: absolute; left: -18px; top: 22px; bottom: 22px; width: 3px; border-radius: 3px; background: var(--caramel); transform: scaleY(0); transform-origin: 50% 0; transition: transform .6s var(--courbe); }
+.soin-carte.est-active::before, .soin-carte.est-choisie::before { transform: scaleY(1); }
+.soin-carte-tete { display: grid; justify-items: start; align-content: start; gap: 10px; padding-top: .2em; }
+.soin-carte-num { font: italic 400 1.7rem/1 var(--police-titres); color: var(--accent-texte); }
+.soin-carte-nom { margin: 0 0 .2em; font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem); line-height: 1.08; }
+.soin-carte-accroche { color: var(--texte-doux); margin: 0 0 .7em; }
+.soin-carte-durees { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 8px; padding: 0; }
+.soin-carte-durees li { display: inline-flex; align-items: baseline; gap: .45em; white-space: nowrap; }
+.soin-carte-durees span { font-size: .95rem; color: var(--texte-doux); }
+.soin-carte-durees strong { font: 400 1.55rem/1.1 var(--police-titres); }
+.soin-carte-actions { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; }
+.lien-fleche--reserver::after { content: '↗'; }
+.lien-fleche--doux { color: var(--texte-doux); }
 
 /* Formules (module tarifs à rouleaux, habillé) */
 .formules { padding-block: var(--section); }
@@ -546,3 +569,50 @@ html.js:is([data-arrivee="intro"], [data-arrivee="voile"]):not(.secours) .eventa
   .introuvable-branche { width: 120px; margin-bottom: 4px; }
   .introuvable .ouv-intro { display: none; }
 }
+
+/* Moment plein cadre de l'accueil : la photo s'ouvre jusqu'au plein écran, les mots s'écartent. */
+.plein { background-color: var(--espresso); color: var(--creme); }
+.plein-cadre { display: grid; place-items: center; }
+.plein-media { position: absolute; inset: 0; border-radius: 0; background: var(--espresso); }
+.plein-media::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 45%, rgba(30, 22, 18, .1) 0%, rgba(30, 22, 18, .35) 60%, rgba(30, 22, 18, .6) 100%), linear-gradient(0deg, rgba(24, 18, 14, .82) 0%, rgba(24, 18, 14, 0) 34%); }
+.plein-mots { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .04em; margin: 0; padding: 0 var(--gouttiere);
+  font: 400 clamp(2.4rem, 6.4vw, 7.4rem)/1.02 var(--police-titres); color: var(--creme); pointer-events: none; white-space: nowrap; text-shadow: 0 2px 30px rgba(24, 18, 14, .35); }
+.plein-mots span { display: block; }
+.plein-mots span:last-child { font-style: italic; color: #F1C998; }
+.plein-legende { position: absolute; z-index: 2; left: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); right: var(--gouttiere); bottom: calc(var(--barres-h) + clamp(28px, 6vh, 64px)); max-width: 34rem; margin: 0;
+  font-size: clamp(1.05rem, 1rem + .3vw, 1.25rem); color: var(--creme); }
+:is(html.secours, html:not(.js)) .plein-mots { position: relative; inset: auto; flex-wrap: wrap; white-space: normal; padding-block: 40px; }
+:is(html.secours, html:not(.js)) .plein-media { position: relative; height: 70svh; }
+:is(html.secours, html:not(.js)) .plein-legende { position: relative; left: auto; bottom: auto; padding: 24px var(--gouttiere) 48px; }
+@media (max-width: 760px) { .plein-mots { font-size: clamp(1.9rem, 8vw, 3rem); } .plein-mots span:last-child { white-space: normal; width: 5.6em; text-align: right; } .plein-mots span:first-child { width: 5.6em; } }
+
+/* Page Soins : sommaire collant qui suit la lecture, éventail visiblement cliquable. */
+.soins-sommaire { position: sticky; top: var(--entete-h); z-index: 700; background: color-mix(in srgb, var(--lin) 96%, #fff); border-block: 1px solid var(--ligne); transition: top .35s var(--courbe); }
+html.entete-cache .soins-sommaire { top: 0; }
+.soins-sommaire ul { display: flex; justify-content: center; gap: 4px clamp(10px, 2.4vw, 32px); list-style: none; margin: 0 auto; padding: 0 var(--gouttiere); max-width: calc(var(--largeur) + 2 * var(--gouttiere)); overflow-x: auto; scrollbar-width: none; }
+.soins-sommaire ul::-webkit-scrollbar { display: none; }
+.soins-sommaire a { position: relative; display: inline-flex; align-items: center; min-height: 52px; min-width: 44px; justify-content: center; white-space: nowrap; text-decoration: none; font-weight: 500; font-size: .98rem; color: var(--texte-doux); }
+.soins-sommaire a[aria-current] { color: var(--texte); }
+.soins-sommaire a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 10px; height: 2px; background: var(--caramel); transform: scaleX(0); transition: transform .4s var(--courbe); }
+.soins-sommaire a[aria-current]::after, .soins-sommaire a:hover::after { transform: scaleX(1); }
+body:has(.soins-sommaire) [id] { scroll-margin-top: calc(var(--entete-h) + 64px); }
+.eventail-aide { margin: 0; text-align: center; font-weight: 500; color: var(--accent-texte); }
+.eventail-aide span { display: inline-block; animation: aide-flotte 2.4s ease-in-out infinite; }
+@keyframes aide-flotte { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+.eventail-photo { transition: translate .4s var(--courbe), box-shadow .4s var(--courbe); }
+@media (hover: hover) and (pointer: fine) {
+  .eventail-carte a:hover .eventail-photo, .eventail-carte a:focus-visible .eventail-photo { translate: 0 -12px; box-shadow: 0 30px 44px -24px rgba(42, 32, 26, .65); }
+  .eventail-carte a:hover .eventail-nom { text-decoration: underline; text-decoration-color: var(--caramel); text-underline-offset: .2em; }
+}
+@media (max-width: 760px) {
+  .soins-sommaire ul { justify-content: flex-start; mask-image: linear-gradient(90deg, #000 0, #000 82%, transparent 100%); -webkit-mask-image: linear-gradient(90deg, #000 0, #000 82%, transparent 100%); padding-right: 48px; }
+  .soins-sommaire li:last-child { padding-right: 24px; }
+  .soins-sommaire a { min-height: 48px; font-size: .92rem; }
+  .soin-carte { grid-template-columns: 2.6rem minmax(0, 1fr); column-gap: 12px; }
+  .soin-carte::before { left: -10px; }
+  .choix-soin { padding: 18px 16px; }
+  .choix-soin-boutons { gap: 6px; }
+  .choix-soin-bouton { min-height: 44px; padding: .45em .9em; font-size: .92rem; }
+}
+@media (max-height: 500px) { .eventail-aide { display: none; } }

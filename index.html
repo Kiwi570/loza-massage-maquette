@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6EFE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -152,51 +152,69 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="pierres" id="soins">
   <div class="conteneur pierres-grille">
     <div class="pierres-colonne">
-      <div class="pierres-visuel" data-effet="cinq-pierres">
+      <div class="pierres-visuel" data-effet="cinq-pierres" data-grille="manipuler">
         <figure class="media pierres-photo" style="--cadrage:50% 50%;aspect-ratio:2 / 3">
   <picture>
     <img src="/assets/images/pierres-dos-1200.webp" srcset="/assets/images/pierres-dos-480.webp 480w, /assets/images/pierres-dos-800.webp 800w, /assets/images/pierres-dos-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 40vw" alt="Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté" width="1200" height="1800" loading="lazy" decoding="async">
   </picture>
 </figure>
         <span class="pierre-lueur" data-pierre="0" style="--x:31.5%;--y:41.6%;--l:14.5%;--h:7.6%" aria-hidden="true"></span><span class="pierre-lueur" data-pierre="1" style="--x:34.5%;--y:48.6%;--l:15%;--h:7.4%" aria-hidden="true"></span><span class="pierre-lueur" data-pierre="2" style="--x:37.6%;--y:55.6%;--l:16.4%;--h:8.2%" aria-hidden="true"></span><span class="pierre-lueur" data-pierre="3" style="--x:40.6%;--y:64.1%;--l:17.2%;--h:8.2%" aria-hidden="true"></span><span class="pierre-lueur" data-pierre="4" style="--x:45%;--y:73.1%;--l:18%;--h:8.6%" aria-hidden="true"></span>
+        <button type="button" class="pierre-bouton" data-pierre="0" style="--x:31.5%;--y:41.6%;--l:14.5%;--h:7.6%" aria-label="Voir le soin : Massage relaxant"></button><button type="button" class="pierre-bouton" data-pierre="1" style="--x:34.5%;--y:48.6%;--l:15%;--h:7.4%" aria-label="Voir le soin : Massage sportif"></button><button type="button" class="pierre-bouton" data-pierre="2" style="--x:37.6%;--y:55.6%;--l:16.4%;--h:8.2%" aria-label="Voir le soin : Drainage lymphatique"></button><button type="button" class="pierre-bouton" data-pierre="3" style="--x:40.6%;--y:64.1%;--l:17.2%;--h:8.2%" aria-label="Voir le soin : Massage Kansa Wand"></button><button type="button" class="pierre-bouton" data-pierre="4" style="--x:45%;--y:73.1%;--l:18%;--h:8.6%" aria-label="Voir le soin : Massage aux pierres chaudes"></button>
       </div>
-      <p class="pierres-legende masque-ecran-bas">Cinq pierres chaudes posées le long du dos : une par soin.</p>
+      <p class="pierres-legende masque-ecran-bas">Cinq pierres chaudes, une par soin. <span class="pierres-geste">Cliquez sur une pierre.</span></p>
     </div>
     <div class="pierres-liste">
       <p class="surtitre" data-anime>La carte</p>
       <h2 class="titre-section" data-anime="lignes">Cinq soins, <em>cinq pierres</em>.</h2>
       <p class="pierres-intro" data-anime>Une carte volontairement courte, pour vous aider à choisir. Chaque séance commence par un échange et s&#39;adapte à votre ressenti.</p>
+      <div class="choix-soin" role="group" aria-labelledby="choix-soin-titre" data-anime>
+        <p class="choix-soin-titre" id="choix-soin-titre">Quel soin pour moi ?</p>
+        <div class="choix-soin-boutons">
+          <button type="button" class="choix-soin-bouton" aria-pressed="false" data-intention="detente" data-soins="relaxant pierres" data-reponse="Pour vous détendre : le massage relaxant, ou les pierres chaudes pour un lâcher-prise plus long.">Me détendre</button><button type="button" class="choix-soin-bouton" aria-pressed="false" data-intention="effort" data-soins="sportif drainage" data-reponse="Après le sport ou la randonnée : le massage sportif, ou le drainage pour des jambes plus légères.">Récupérer après l&#39;effort</button><button type="button" class="choix-soin-bouton" aria-pressed="false" data-intention="visage" data-soins="kansa pierres" data-reponse="Pour le visage et la nuque : le Kansa Wand. Les pierres chaudes finissent aussi sur le visage et le crâne.">Visage, nuque et tête</button><button type="button" class="choix-soin-bouton" aria-pressed="false" data-intention="legerete" data-soins="drainage" data-reponse="Pour la légèreté : le drainage lymphatique, doux et rythmé, sur tout le corps.">Retrouver de la légèreté</button>
+        </div>
+        <p class="choix-soin-reponse" aria-live="polite" data-choix-reponse data-defaut="Touchez ce que vous cherchez : les pierres vous montrent le soin." data-modele-pierre="Pierre {n} : {nom}. Sa carte s&#39;éclaire juste à côté.">Touchez ce que vous cherchez : les pierres vous montrent le soin.</p>
+      </div>
       <ol class="soins-cartes">
-        <li class="soin-carte" data-pierre="0">
-          <div class="soin-carte-tete"><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span><span class="soin-carte-num">01</span></div>
-          <h3 class="soin-carte-nom">Massage relaxant</h3>
-          <p class="soin-carte-accroche">Pour relâcher les tensions et apaiser le mental.</p>
-          <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li><li><span>2 h</span> <strong data-prix>125 €</strong></li></ul>
-          <a href="/soins#relaxant" class="lien-fleche" data-libelle="Les soins">Le détail du soin</a>
-        </li><li class="soin-carte" data-pierre="1">
-          <div class="soin-carte-tete"><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span><span class="soin-carte-num">02</span></div>
-          <h3 class="soin-carte-nom">Massage sportif</h3>
-          <p class="soin-carte-accroche">Un soin tonique et ciblé, avant ou après l&#39;effort.</p>
-          <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li><li><span>2 h</span> <strong data-prix>125 €</strong></li></ul>
-          <a href="/soins#sportif" class="lien-fleche" data-libelle="Les soins">Le détail du soin</a>
-        </li><li class="soin-carte" data-pierre="2">
-          <div class="soin-carte-tete"><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span><span class="soin-carte-num">03</span></div>
-          <h3 class="soin-carte-nom">Drainage lymphatique</h3>
-          <p class="soin-carte-accroche">Un soin doux, inspiré des méthodes Vodder et Leduc.</p>
-          <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>Cure de 6 séances</span> <strong data-prix>390 €</strong></li></ul>
-          <a href="/soins#drainage" class="lien-fleche" data-libelle="Les soins">Le détail du soin</a>
-        </li><li class="soin-carte" data-pierre="3">
-          <div class="soin-carte-tete"><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span><span class="soin-carte-num">04</span></div>
-          <h3 class="soin-carte-nom">Massage Kansa Wand</h3>
-          <p class="soin-carte-accroche">Le rituel du visage, du crâne et du buste, inspiré de l&#39;ayurvéda.</p>
-          <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li></ul>
-          <a href="/soins#kansa" class="lien-fleche" data-libelle="Les soins">Le détail du soin</a>
-        </li><li class="soin-carte" data-pierre="4">
-          <div class="soin-carte-tete"><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span><span class="soin-carte-num">05</span></div>
-          <h3 class="soin-carte-nom">Massage aux pierres chaudes</h3>
-          <p class="soin-carte-accroche">Le massage signature : du corps au visage, porté par la chaleur.</p>
-          <ul class="soin-carte-durees"><li><span>2 h</span> <strong data-prix>135 €</strong></li></ul>
-          <a href="/soins#pierres" class="lien-fleche" data-libelle="Les soins">Le détail du soin</a>
+        <li class="soin-carte" data-pierre="0" data-soin="relaxant">
+          <div class="soin-carte-tete"><span class="soin-carte-num">01</span><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">Massage relaxant</h3>
+            <p class="soin-carte-accroche">Pour relâcher les tensions et apaiser le mental.</p>
+            <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li><li><span>2 h</span> <strong data-prix>125 €</strong></li></ul>
+            <p class="soin-carte-actions"><a class="lien-fleche lien-fleche--reserver" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="/soins#relaxant" class="lien-fleche lien-fleche--doux" data-libelle="Les soins">Le détail</a></p>
+          </div>
+        </li><li class="soin-carte" data-pierre="1" data-soin="sportif">
+          <div class="soin-carte-tete"><span class="soin-carte-num">02</span><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">Massage sportif</h3>
+            <p class="soin-carte-accroche">Un soin tonique et ciblé, avant ou après l&#39;effort.</p>
+            <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li><li><span>2 h</span> <strong data-prix>125 €</strong></li></ul>
+            <p class="soin-carte-actions"><a class="lien-fleche lien-fleche--reserver" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="/soins#sportif" class="lien-fleche lien-fleche--doux" data-libelle="Les soins">Le détail</a></p>
+          </div>
+        </li><li class="soin-carte" data-pierre="2" data-soin="drainage">
+          <div class="soin-carte-tete"><span class="soin-carte-num">03</span><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">Drainage lymphatique</h3>
+            <p class="soin-carte-accroche">Un soin doux, inspiré des méthodes Vodder et Leduc.</p>
+            <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>Cure de 6 séances</span> <strong data-prix>390 €</strong></li></ul>
+            <p class="soin-carte-actions"><a class="lien-fleche lien-fleche--reserver" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="/soins#drainage" class="lien-fleche lien-fleche--doux" data-libelle="Les soins">Le détail</a></p>
+          </div>
+        </li><li class="soin-carte" data-pierre="3" data-soin="kansa">
+          <div class="soin-carte-tete"><span class="soin-carte-num">04</span><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">Massage Kansa Wand</h3>
+            <p class="soin-carte-accroche">Le rituel du visage, du crâne et du buste, inspiré de l&#39;ayurvéda.</p>
+            <ul class="soin-carte-durees"><li><span>1 h</span> <strong data-prix>65 €</strong></li><li><span>1 h 30</span> <strong data-prix>95 €</strong></li></ul>
+            <p class="soin-carte-actions"><a class="lien-fleche lien-fleche--reserver" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="/soins#kansa" class="lien-fleche lien-fleche--doux" data-libelle="Les soins">Le détail</a></p>
+          </div>
+        </li><li class="soin-carte" data-pierre="4" data-soin="pierres">
+          <div class="soin-carte-tete"><span class="soin-carte-num">05</span><span class="galet galet--carte" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+          <div class="soin-carte-corps">
+            <h3 class="soin-carte-nom">Massage aux pierres chaudes</h3>
+            <p class="soin-carte-accroche">Le massage signature : du corps au visage, porté par la chaleur.</p>
+            <ul class="soin-carte-durees"><li><span>2 h</span> <strong data-prix>135 €</strong></li></ul>
+            <p class="soin-carte-actions"><a class="lien-fleche lien-fleche--reserver" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="/soins#pierres" class="lien-fleche lien-fleche--doux" data-libelle="Les soins">Le détail</a></p>
+          </div>
         </li>
       </ol>
       <p><a href="/soins" class="bouton bouton--contour" data-libelle="Les soins">Toute la carte des soins</a></p>
@@ -236,6 +254,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </ul>
   <p class="trf__note">Formules utilisables sur les massages relaxant, sportif et Kansa Wand. L&#39;économie est calculée sur le prix à l&#39;unité.</p>
 </div>
+  </div>
+</section>
+<section class="plein" id="toucher" data-fx="plein-ecran" data-fx-depart="inset(16% 18% 16% 18% round 28px)">
+  <div class="plein-cadre" data-collant>
+    <figure class="media plein-media" style="--cadrage:40% 50%;--cadrage-mobile:50% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/plein-pierres-mobile-640.webp 640w, /assets/images/plein-pierres-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/plein-pierres-1280.webp" srcset="/assets/images/plein-pierres-960.webp 960w, /assets/images/plein-pierres-1280.webp 1280w, /assets/images/plein-pierres-1920.webp 1920w" sizes="100vw" alt="Deux pierres chaudes tenues à plat sur le dos, sous les mains de Léa" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <h2 class="visuellement-cache">Le toucher, un langage de calme</h2>
+    <p class="plein-mots" aria-hidden="true" data-audit-ignorer><span data-fx-ecarte="g">Le toucher,</span> <span data-fx-ecarte="d">un langage de calme.</span></p>
+    <p class="plein-legende" data-fx-apres>Chaque séance part d&#39;une intention : relâcher, récupérer, ralentir. Le toucher s&#39;adapte au fil de votre ressenti.</p>
   </div>
 </section>
 <section class="lea-bloc" id="lea">

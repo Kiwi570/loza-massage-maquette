@@ -2,7 +2,7 @@
   "nom": "Loza Massage",
   "adresse": "https://loza-massage-maquette.vercel.app",
   "siteActuel": "www.lozamassage.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "soins", "lea-et-le-cabinet", "offrir", "contact"],
   "reservation": "https://www.sumupbookings.com/loza",

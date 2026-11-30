@@ -1,6 +1,6 @@
 /* Pont entre les modules de la bibliothèque et le socle de la maquette : les modules appellent pret([...])
    et reçoivent GSAP, ScrollTrigger et les outils du socle (boucles, rafraîchissement), sans rien charger d'autre. */
-import { rafraichir, boucle as boucleSocle } from '../socle/index.js?v=1';
+import { rafraichir, boucle as boucleSocle } from '../socle/index.js?v=2';
 
 const souris = () => matchMedia('(hover: hover) and (pointer: fine)').matches;
 export const socle = {

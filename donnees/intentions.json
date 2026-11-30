@@ -1,0 +1,10 @@
+[
+  { "cle": "detente", "libelle": "Me détendre", "soins": ["relaxant", "pierres"],
+    "reponse": "Pour vous détendre : le massage relaxant, ou les pierres chaudes pour un lâcher-prise plus long." },
+  { "cle": "effort", "libelle": "Récupérer après l'effort", "soins": ["sportif", "drainage"],
+    "reponse": "Après le sport ou la randonnée : le massage sportif, ou le drainage pour des jambes plus légères." },
+  { "cle": "visage", "libelle": "Visage, nuque et tête", "soins": ["kansa", "pierres"],
+    "reponse": "Pour le visage et la nuque : le Kansa Wand. Les pierres chaudes finissent aussi sur le visage et le crâne." },
+  { "cle": "legerete", "libelle": "Retrouver de la légèreté", "soins": ["drainage"],
+    "reponse": "Pour la légèreté : le drainage lymphatique, doux et rythmé, sur tout le corps." }
+]

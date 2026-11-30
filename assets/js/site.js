@@ -2,9 +2,9 @@
    les boucles et la bibliothèque d'effets ; ce fichier ne contient que ce qui est propre au client.
    Effets du plan (data-effet) : cinq-pierres, fumee, vapeur, formule, branche (trace du socle), eventail,
    galet-portrait, carte-cadeau, lampe. */
-import { demarrer, boucle, versObjet, quand, rafraichir } from './socle/index.js?v=1';
-import { init as initTarifs } from './modules/tarifs-a-rouleaux.js?v=1';
-import { init as initCarteCadeau } from './modules/carte-cadeau-qui-se-compose.js?v=1';
+import { demarrer, boucle, versObjet, quand, rafraichir, aller } from './socle/index.js?v=2';
+import { init as initTarifs } from './modules/tarifs-a-rouleaux.js?v=2';
+import { init as initCarteCadeau } from './modules/carte-cadeau-qui-se-compose.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -69,42 +69,128 @@ function fumees() {
   }
 }
 
-/* ---------- Les cinq pierres : chaque soin qui passe allume sa pierre sur la photo ---------- */
+/* ---------- Les cinq pierres : chaque soin qui passe allume sa pierre sur la photo ----------
+   « Quel soin pour moi ? » : une intention (ou une pierre cliquée) prend la main sur le défilement,
+   allume les pierres des soins conseillés et éclaire leurs cartes. Un second clic rend la main. */
 function cinqPierres() {
   const vis = $('[data-effet="cinq-pierres"]');
-  if (!vis || !gsap || !ST) return;
+  if (!vis) return;
+  const section = vis.closest('.pierres');
   const lueurs = $$('.pierre-lueur', vis);
   const cartes = $$('.soin-carte[data-pierre]');
+  const cles = cartes.map((c) => c.dataset.soin);
+  const intentions = $$('.choix-soin-bouton');
+  const pierres = $$('.pierre-bouton', vis);
+  const reponse = $('[data-choix-reponse]');
+  let choix = null;
+  let rejouer = () => {};
   const allumer = (n) => {
     lueurs.forEach((l, i) => { l.classList.toggle('chaude', i <= n); l.classList.toggle('active', i === n); });
     cartes.forEach((c, i) => { c.classList.toggle('est-active', i === n); c.classList.toggle('chaude', i <= n); });
     vis.style.setProperty('--chaleur', String(Math.max(0, n + 1) / lueurs.length));
   };
+  const auDefilement = (n) => { if (!choix) allumer(n); };
+
+  const montrer = (soins, texte, source) => {
+    choix = soins;
+    section?.classList.add('en-choix');
+    const idx = soins.map((k) => cles.indexOf(k)).filter((i) => i >= 0);
+    lueurs.forEach((l, i) => { const on = idx.includes(i); l.classList.toggle('active', on); l.classList.toggle('chaude', on); });
+    cartes.forEach((c, i) => { const on = idx.includes(i); c.classList.toggle('est-choisie', on); c.classList.toggle('chaude', on); c.classList.remove('est-active'); });
+    vis.style.setProperty('--chaleur', '1');
+    intentions.forEach((b) => b.setAttribute('aria-pressed', String(b === source)));
+    pierres.forEach((b) => b.setAttribute('aria-pressed', String(b === source)));
+    if (reponse) reponse.textContent = texte;
+    /* La première carte conseillée vient à l'écran si elle n'y est pas déjà. */
+    const premiere = cartes[Math.min(...idx)];
+    if (premiere) {
+      const r = premiere.getBoundingClientRect();
+      if (r.top > innerHeight - 140 || r.bottom < 80) aller(premiere);
+    }
+  };
+  const relacher = () => {
+    choix = null;
+    section?.classList.remove('en-choix');
+    cartes.forEach((c) => c.classList.remove('est-choisie'));
+    intentions.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    pierres.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (reponse) reponse.textContent = reponse.dataset.defaut || '';
+    rejouer();
+  };
+  intentions.forEach((b) => b.addEventListener('click', () => {
+    if (b.getAttribute('aria-pressed') === 'true') return relacher();
+    montrer((b.dataset.soins || '').split(' ').filter(Boolean), b.dataset.reponse || '', b);
+  }));
+  pierres.forEach((b) => b.addEventListener('click', () => {
+    if (b.getAttribute('aria-pressed') === 'true') return relacher();
+    const i = Number(b.dataset.pierre);
+    const nom = $('.soin-carte-nom', cartes[i])?.textContent || '';
+    const modele = reponse?.dataset.modelePierre || '{nom}';
+    montrer([cles[i]], modele.replace('{n}', String(i + 1)).replace('{nom}', nom), b);
+  }));
+
+  if (!gsap || !ST) { allumer(lueurs.length - 1); rejouer = () => allumer(lueurs.length - 1); return; }
   /* La photo monte doucement pendant la lecture (le visuel lui-même bouge au défilement). */
   gsap.fromTo(vis, { y: 24 }, { y: -24, ease: 'none', scrollTrigger: { trigger: '.pierres', start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
   const mm = gsap.matchMedia();
   mm.add('(min-width: 761px) and (min-height: 600px)', () => {
     let centres = [];
+    let dernier = null;
     const maj = (self) => {
+      dernier = self;
       const y = self.scroll() + innerHeight * 0.55;
       let n = -1;
       centres.forEach((c, i) => { if (y >= c) n = i; });
-      allumer(n);
+      auDefilement(n);
     };
     const st = ST.create({
       trigger: '.soins-cartes', start: 'top 85%', end: 'bottom 20%',
       onRefresh: (self) => { centres = cartes.map((c) => c.getBoundingClientRect().top + scrollY + c.offsetHeight * 0.35); maj(self); },
       onUpdate: maj,
     });
+    rejouer = () => { if (dernier) maj(dernier); else allumer(-1); };
     return () => st.kill();
   });
   mm.add('(max-width: 760px), (max-height: 599px)', () => {
-    const tl = gsap.timeline({ paused: true });
-    lueurs.forEach((_, i) => tl.call(() => allumer(i), null, i * 0.35));
+    let fini = false;
+    const tl = gsap.timeline({ paused: true, onComplete: () => { fini = true; } });
+    lueurs.forEach((_, i) => tl.call(() => auDefilement(i), null, i * 0.35));
     const st = ST.create({ trigger: vis, start: 'top 70%', once: true, onEnter: () => tl.play() });
     const sts = cartes.map((c) => ST.create({ trigger: c, start: 'top 75%', end: 'bottom 25%', toggleClass: 'est-active' }));
+    rejouer = () => { allumer(fini ? lueurs.length - 1 : -1); };
     return () => { st.kill(); sts.forEach((s) => s.kill()); };
   });
+}
+
+/* ---------- Sommaire collant de la page Soins ----------
+   Le clic pose la section juste sous le sommaire (en-tête caché en descendant, visible en remontant),
+   et sur téléphone le lien du soin en cours de lecture reste visible dans la bande qui défile. */
+function sommaireSoins() {
+  const nav = $('.soins-sommaire');
+  if (!nav) return;
+  const ul = $('ul', nav);
+  nav.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    const cible = a && document.querySelector(a.getAttribute('href'));
+    if (!cible) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const haut = cible.getBoundingClientRect().top;
+    const enteteH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--entete-h')) || 0;
+    const marge = nav.offsetHeight + (haut > 0 ? 0 : enteteH) - 1;
+    history.pushState(null, '', a.getAttribute('href'));
+    aller(scrollY + haut - marge);
+    if (!cible.hasAttribute('tabindex')) cible.setAttribute('tabindex', '-1');
+    cible.focus({ preventScroll: true });
+  });
+  if (!ul) return;
+  const centrer = () => {
+    const a = $('[aria-current]', nav);
+    if (!a || ul.scrollWidth <= ul.clientWidth) return;
+    const li = a.closest('li') || a;
+    ul.scrollTo({ left: li.offsetLeft - (ul.clientWidth - li.offsetWidth) / 2, behavior: 'smooth' });
+  };
+  new MutationObserver(centrer).observe(nav, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
 }
 
 /* ---------- Éventail des cinq soins (page Soins) ---------- */
@@ -239,6 +325,7 @@ demarrer({
     modules();
     preremplirContact();
     cinqPierres();
+    sommaireSoins();
     eventailDefilement();
     galetPortrait();
     lampe();
