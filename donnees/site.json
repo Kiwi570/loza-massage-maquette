@@ -1,0 +1,21 @@
+{
+  "nom": "Loza Massage",
+  "adresse": "https://loza-massage-maquette.vercel.app",
+  "siteActuel": "www.lozamassage.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "soins", "lea-et-le-cabinet", "offrir", "contact"],
+  "reservation": "https://www.sumupbookings.com/loza",
+  "couleurs": { "fond": "#F6EFE6", "texte": "#2A201A", "voile": "#2A201A", "theme": "#F6EFE6", "ouverture": "#2A201A", "menu": "#F6EFE6" },
+  "formeVoile": "iris",
+  "contact": {
+    "telephone": "06 69 27 34 38", "telephoneLien": "+33669273438", "email": "contact@lozamassage.fr",
+    "adresse": "25 avenue Pierre Rousset, 48140 Le Malzieu-Ville",
+    "rue": "25 avenue Pierre Rousset", "ville": "48140 Le Malzieu-Ville",
+    "instagram": "https://www.instagram.com/loza_massage/", "facebook": "https://www.facebook.com/profile.php?id=61584792073398",
+    "plans": "https://www.google.com/maps/search/?api=1&query=25+avenue+Pierre+Rousset+48140+Le+Malzieu-Ville"
+  },
+  "polices": ["/assets/fonts/instrument-serif-latin-400-normal.woff2", "/assets/fonts/jost-latin-400-normal.woff2"],
+  "imagePartage": "ouverture-kansa-1200.webp",
+  "curseur": true
+}

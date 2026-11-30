@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La carte des soins · Loza Massage, Le Malzieu-Ville</title>
+<meta name="description" content="Massage relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes : durées, prix, déroulé et formules de 3 ou 5 massages.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://loza-massage-maquette.vercel.app/soins">
+<style>:root{--fond:#F6EFE6;--texte:#2A201A;--voile-fond:#2A201A;--ouverture-fond:#2A201A;--menu-fond:#F6EFE6}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6EFE6">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loza Massage">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La carte des soins · Loza Massage, Le Malzieu-Ville">
+<meta property="og:description" content="Massage relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes : durées, prix, déroulé et formules de 3 ou 5 massages.">
+<meta property="og:url" content="https://loza-massage-maquette.vercel.app/soins">
+<meta property="og:image" content="https://loza-massage-maquette.vercel.app/assets/partage/soins-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cinq pierres chaudes posées le long du dos">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Loza Massage","description":"Cabinet de massages bien-être au Malzieu-Ville (Lozère) : relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes.","telephone":"+33 6 69 27 34 38","email":"contact@lozamassage.fr","address":{"@type":"PostalAddress","streetAddress":"25 avenue Pierre Rousset","postalCode":"48140","addressLocality":"Le Malzieu-Ville","addressRegion":"Lozère","addressCountry":"FR"},"founder":{"@type":"Person","name":"Léa"},"priceRange":"65 € – 135 €","sameAs":["https://www.instagram.com/loza_massage/","https://www.facebook.com/profile.php?id=61584792073398"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><span class="voile-galet" aria-hidden="true"></span><span data-voile-libelle>Les soins</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-branche" viewBox="0 0 200 92" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M8 84 C 52 74, 104 58, 194 44"/><path pathLength="1" d="M52 72 C 40 56, 42 38, 60 24 C 64 42, 60 58, 52 72 Z"/><path pathLength="1" d="M92 62 C 86 42, 96 24, 116 12 C 114 32, 106 48, 92 62 Z"/><path pathLength="1" d="M132 54 C 144 66, 160 72, 178 72 C 166 60, 150 54, 132 54 Z"/><path pathLength="1" d="M112 58 C 110 72, 102 82, 88 88 C 92 74, 100 64, 112 58 Z"/></svg>
+  <p class="intro-nom"><span class="intro-lettre">L</span><span class="intro-lettre">o</span><span class="intro-lettre">z</span><span class="intro-lettre">a</span></p>
+  <p class="intro-devise">Entre pierre et peau</p>
+  <span class="intro-galet" data-ouverture-objet><span class="intro-galet-chaleur"></span></span>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Loza Massage, retour à l&#39;accueil">
+      <img src="/assets/images/logo-loza.png" alt="" width="302" height="268">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/soins" data-libelle="Les soins" aria-current="page">Les soins</a></li><li><a href="/lea-et-le-cabinet" data-libelle="Léa et le cabinet">Léa et le cabinet</a></li><li><a href="/offrir" data-libelle="Offrir">Offrir</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener" data-survol="magnetique">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/soins" class="menu-lien" data-libelle="Les soins" aria-current="page">Les soins</a></li><li style="--i:2"><a href="/lea-et-le-cabinet" class="menu-lien" data-libelle="Léa et le cabinet">Léa et le cabinet</a></li><li style="--i:3"><a href="/offrir" class="menu-lien" data-libelle="Offrir">Offrir</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver en ligne<span class="visuellement-cache"> (nouvel onglet)</span></a> <a class="bouton bouton--contour" href="tel:+33669273438">Appeler 06 69 27 34 38</a></p>
+  <p class="menu-adresse">25 avenue Pierre Rousset, 48140 Le Malzieu-Ville</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-soins" id="debut">
+  <div class="conteneur ouv-soins-tete">
+    <p class="surtitre ouv-anime masque-ecran-tres-bas" data-anime="gsap">La carte des soins</p>
+    <h1 class="ouv-titre ouv-titre--centre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">Cinq massages, <em>une carte courte</em>.</span></span></h1>
+    <p class="ouv-intro ouv-anime masque-ecran-bas" data-anime="gsap">De 65 € l&#39;heure au soin signature de 2 h aux pierres chaudes. Chaque séance commence par un échange, puis s&#39;adapte à votre ressenti.</p>
+    <div class="ouv-actions ouv-anime" data-anime="gsap">
+      <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener" data-action-principale data-survol="magnetique">Réserver une séance<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      <p class="ouv-info" data-info-cle><span class="galet galet--mini" aria-hidden="true"><span class="galet-chaleur"></span></span>Formules de 3 ou 5 massages, valables 6 mois</p>
+    </div>
+  </div>
+  <ul class="eventail" data-effet="eventail" aria-label="Les cinq soins">
+    <li class="eventail-carte" style="--i:0">
+      <a href="#relaxant" data-sans-transition>
+        <figure class="media eventail-photo" style="--cadrage:50% 40%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-relaxant-1200.webp" srcset="/assets/images/soin-relaxant-480.webp 480w, /assets/images/soin-relaxant-800.webp 800w, /assets/images/soin-relaxant-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 17vw" alt="" width="1200" height="1800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+        <span class="eventail-nom">Relaxant</span>
+        <span class="eventail-prix">dès 65 €</span>
+      </a>
+    </li><li class="eventail-carte" style="--i:1">
+      <a href="#sportif" data-sans-transition>
+        <figure class="media eventail-photo" style="--cadrage:50% 45%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-sportif-1200.webp" srcset="/assets/images/soin-sportif-480.webp 480w, /assets/images/soin-sportif-800.webp 800w, /assets/images/soin-sportif-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 17vw" alt="" width="1200" height="1800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+        <span class="eventail-nom">Sportif</span>
+        <span class="eventail-prix">dès 65 €</span>
+      </a>
+    </li><li class="eventail-carte" style="--i:2">
+      <a href="#drainage" data-sans-transition>
+        <figure class="media eventail-photo" data-iris-centre style="--cadrage:50% 50%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-drainage-1200.webp" srcset="/assets/images/soin-drainage-480.webp 480w, /assets/images/soin-drainage-800.webp 800w, /assets/images/soin-drainage-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 17vw" alt="" width="1200" height="1800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+        <span class="eventail-nom">Drainage</span>
+        <span class="eventail-prix">dès 65 €</span>
+      </a>
+    </li><li class="eventail-carte" style="--i:3">
+      <a href="#kansa" data-sans-transition>
+        <figure class="media eventail-photo" style="--cadrage:50% 40%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-kansa-1200.webp" srcset="/assets/images/soin-kansa-480.webp 480w, /assets/images/soin-kansa-800.webp 800w, /assets/images/soin-kansa-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 17vw" alt="" width="1200" height="1800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+        <span class="eventail-nom">Kansa Wand</span>
+        <span class="eventail-prix">dès 65 €</span>
+      </a>
+    </li><li class="eventail-carte" style="--i:4">
+      <a href="#pierres" data-sans-transition>
+        <figure class="media eventail-photo" style="--cadrage:50% 55%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/pierres-dos-1200.webp" srcset="/assets/images/pierres-dos-480.webp 480w, /assets/images/pierres-dos-800.webp 800w, /assets/images/pierres-dos-1200.webp 1200w" sizes="(max-width: 760px) 30vw, 17vw" alt="" width="1200" height="1800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+        <span class="eventail-nom">Pierres chaudes</span>
+        <span class="eventail-prix">dès 135 €</span>
+      </a>
+    </li>
+  </ul>
+</section>
+<section class="soin  " id="relaxant">
+  <div class="conteneur soin-grille">
+    <div class="soin-visuel">
+      <figure class="media soin-photo" data-anime="rideau" style="--cadrage:50% 40%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-relaxant-1200.webp" srcset="/assets/images/soin-relaxant-480.webp 480w, /assets/images/soin-relaxant-800.webp 800w, /assets/images/soin-relaxant-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 38vw" alt="Massage du cuir chevelu, la cliente allongée, yeux fermés" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="soin-galet-num" aria-hidden="true">01</span>
+    </div>
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>01 · Relaxant</p>
+      <h2 class="titre-section" data-anime="lignes">Massage relaxant</h2>
+      <p class="soin-accroche" data-anime>Pour relâcher les tensions et apaiser le mental.</p>
+      <p data-anime>Inspiré du massage californien et réalisé de façon intuitive : des gestes lents, fluides et enveloppants, une pression ajustée pendant la séance selon votre sensibilité et les zones qui en demandent plus.</p>
+      <dl class="soin-infos" data-anime>
+        <div><dt>Zones</dt><dd>Corps entier, sauf le visage et le ventre.</dd></div>
+        <div><dt>Pour qui</dt><dd>Quand la tête et le corps ont besoin de ralentir, pour une vraie pause rien qu&#39;à vous.</dd></div>
+        <div><dt>Ce que l&#39;on ressent souvent</dt><dd>Une détente profonde · Une sensation de légèreté · Un temps pour revenir à ses sensations</dd></div>
+      </dl>
+      <p class="visuellement-cache">Durées et tarifs</p>
+      <ul class="soin-tarifs" data-anime="cascade">
+        <li><span class="soin-tarif-duree">1 h</span><strong class="soin-tarif-prix" data-prix>65 €</strong></li><li><span class="soin-tarif-duree">1 h 30</span><strong class="soin-tarif-prix" data-prix>95 €</strong></li><li><span class="soin-tarif-duree">2 h</span><strong class="soin-tarif-prix" data-prix>125 €</strong></li>
+      </ul>
+      <p class="soin-actions" data-anime>
+        <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver ce soin<span class="visuellement-cache"> (nouvel onglet)</span></a>
+        <a href="/offrir?soin=relaxant#composer" class="lien-fleche" data-libelle="Offrir">Offrir ce soin</a>
+      </p>
+    </div>
+  </div>
+</section><section class="soin soin--inverse " id="sportif">
+  <div class="conteneur soin-grille">
+    <div class="soin-visuel">
+      <figure class="media soin-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 45%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-sportif-1200.webp" srcset="/assets/images/soin-sportif-480.webp 480w, /assets/images/soin-sportif-800.webp 800w, /assets/images/soin-sportif-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 38vw" alt="Léa travaille la jambe pliée d&#39;un client, serviette sur l&#39;épaule" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="soin-galet-num" aria-hidden="true">02</span>
+    </div>
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>02 · Sportif</p>
+      <h2 class="titre-section" data-anime="lignes">Massage sportif</h2>
+      <p class="soin-accroche" data-anime>Un soin tonique et ciblé, avant ou après l&#39;effort.</p>
+      <p data-anime>Pressions profondes, pétrissages et manœuvres dynamiques, avec des étirements : le travail se concentre sur une ou plusieurs zones, à une intensité réglée sur votre ressenti et votre activité.</p>
+      <dl class="soin-infos" data-anime>
+        <div><dt>Zones</dt><dd>Jambes et pieds · dos et trapèzes · bras et buste.</dd></div>
+        <div><dt>Pour qui</dt><dd>Sportifs amateurs ou confirmés, randonneurs de passage, et toutes les tensions du quotidien.</dd></div>
+        <div><dt>Ce que l&#39;on ressent souvent</dt><dd>Des muscles qui se relâchent · Des mouvements plus libres · Des jambes plus légères après la marche</dd></div>
+      </dl>
+      <p class="visuellement-cache">Durées et tarifs</p>
+      <ul class="soin-tarifs" data-anime="cascade">
+        <li><span class="soin-tarif-duree">1 h</span><strong class="soin-tarif-prix" data-prix>65 €</strong></li><li><span class="soin-tarif-duree">1 h 30</span><strong class="soin-tarif-prix" data-prix>95 €</strong></li><li><span class="soin-tarif-duree">2 h</span><strong class="soin-tarif-prix" data-prix>125 €</strong></li>
+      </ul>
+      <p class="soin-actions" data-anime>
+        <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver ce soin<span class="visuellement-cache"> (nouvel onglet)</span></a>
+        <a href="/offrir?soin=sportif#composer" class="lien-fleche" data-libelle="Offrir">Offrir ce soin</a>
+      </p>
+    </div>
+  </div>
+</section><section class="soin  fond-sable" id="drainage">
+  <div class="conteneur soin-grille">
+    <div class="soin-visuel">
+      <figure class="media soin-photo" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-drainage-1200.webp" srcset="/assets/images/soin-drainage-480.webp 480w, /assets/images/soin-drainage-800.webp 800w, /assets/images/soin-drainage-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 38vw" alt="Léa tient la main et le bras d&#39;une cliente, gestes lents et légers" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="soin-galet-num" aria-hidden="true">03</span>
+    </div>
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>03 · Drainage</p>
+      <h2 class="titre-section" data-anime="lignes">Drainage lymphatique</h2>
+      <p class="soin-accroche" data-anime>Un soin doux, inspiré des méthodes Vodder et Leduc.</p>
+      <p data-anime>Des mouvements lents et rythmés, une pression légère qui suit le trajet de la lymphe, et des pompages doux : tout le corps est traité, sans pression profonde.</p>
+      <dl class="soin-infos" data-anime>
+        <div><dt>Zones</dt><dd>Corps entier.</dd></div>
+        <div><dt>Pour qui</dt><dd>Pour retrouver une sensation de légèreté ; une séance par mois est souvent conseillée pour l&#39;entretien.</dd></div>
+        <div><dt>Ce que l&#39;on ressent souvent</dt><dd>Une sensation de jambes légères · Un grand calme · Une détente qui aide à bien dormir</dd></div>
+      </dl>
+      <p class="visuellement-cache">Durées et tarifs</p>
+      <ul class="soin-tarifs" data-anime="cascade">
+        <li><span class="soin-tarif-duree">1 h</span><strong class="soin-tarif-prix" data-prix>65 €</strong></li><li><span class="soin-tarif-duree">Cure de 6 séances</span><strong class="soin-tarif-prix" data-prix>390 €</strong></li>
+      </ul>
+      <p class="soin-actions" data-anime>
+        <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver ce soin<span class="visuellement-cache"> (nouvel onglet)</span></a>
+        <a href="/offrir?soin=drainage#composer" class="lien-fleche" data-libelle="Offrir">Offrir ce soin</a>
+      </p>
+    </div>
+  </div>
+</section><section class="soin soin--inverse " id="kansa">
+  <div class="conteneur soin-grille">
+    <div class="soin-visuel">
+      <figure class="media soin-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 40%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/soin-kansa-1200.webp" srcset="/assets/images/soin-kansa-480.webp 480w, /assets/images/soin-kansa-800.webp 800w, /assets/images/soin-kansa-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 38vw" alt="Kansa Wand en bois et cuivre posé sur le front, l&#39;autre main sur la tempe" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="soin-galet-num" aria-hidden="true">04</span>
+    </div>
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>04 · Kansa Wand</p>
+      <h2 class="titre-section" data-anime="lignes">Massage Kansa Wand</h2>
+      <p class="soin-accroche" data-anime>Le rituel du visage, du crâne et du buste, inspiré de l&#39;ayurvéda.</p>
+      <p data-anime>Un travail manuel doux et précis, puis le Kansa Wand, un outil en bois aux embouts en cuivre : des mouvements lents et circulaires qui prolongent la détente et laissent une sensation de fraîcheur.</p>
+      <dl class="soin-infos" data-anime>
+        <div><dt>Zones</dt><dd>Front, tempes, mâchoire, cuir chevelu, nuque et haut du buste.</dd></div>
+        <div><dt>Pour qui</dt><dd>Pour les mâchoires serrées, la nuque raide et les journées d&#39;écran.</dd></div>
+        <div><dt>Ce que l&#39;on ressent souvent</dt><dd>Des traits détendus · Une sensation de fraîcheur · Un teint qui paraît reposé</dd></div>
+      </dl>
+      <p class="visuellement-cache">Durées et tarifs</p>
+      <ul class="soin-tarifs" data-anime="cascade">
+        <li><span class="soin-tarif-duree">1 h</span><strong class="soin-tarif-prix" data-prix>65 €</strong></li><li><span class="soin-tarif-duree">1 h 30</span><strong class="soin-tarif-prix" data-prix>95 €</strong></li>
+      </ul>
+      <p class="soin-actions" data-anime>
+        <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver ce soin<span class="visuellement-cache"> (nouvel onglet)</span></a>
+        <a href="/offrir?soin=kansa#composer" class="lien-fleche" data-libelle="Offrir">Offrir ce soin</a>
+      </p>
+    </div>
+  </div>
+</section><section class="soin  " id="pierres">
+  <div class="conteneur soin-grille">
+    <div class="soin-visuel">
+      <figure class="media soin-photo" data-anime="rideau" style="--cadrage:50% 55%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/pierres-dos-1200.webp" srcset="/assets/images/pierres-dos-480.webp 480w, /assets/images/pierres-dos-800.webp 800w, /assets/images/pierres-dos-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 38vw" alt="Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté" width="1200" height="1800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="soin-galet-num" aria-hidden="true">05</span>
+    </div>
+    <div class="soin-texte">
+      <p class="surtitre" data-anime>05 · Pierres chaudes</p>
+      <h2 class="titre-section" data-anime="lignes">Massage aux pierres chaudes</h2>
+      <p class="soin-accroche" data-anime>Le massage signature : du corps au visage, porté par la chaleur.</p>
+      <p data-anime>Tout le corps, avec des gestes lents et enveloppants ; les pierres chaudes accompagnent les mains et diffusent leur chaleur peu à peu. Le soin se termine sur le visage et le crâne, avec des gestes plus doux.</p>
+      <dl class="soin-infos" data-anime>
+        <div><dt>Zones</dt><dd>Corps entier, visage et cuir chevelu.</dd></div>
+        <div><dt>Pour qui</dt><dd>Pour un lâcher-prise complet, ou pour offrir le plus long des soins.</dd></div>
+        <div><dt>Ce que l&#39;on ressent souvent</dt><dd>Une détente profonde · La chaleur qui enveloppe · Un lâcher-prise du corps au visage</dd></div>
+      </dl>
+      <p class="visuellement-cache">Durées et tarifs</p>
+      <ul class="soin-tarifs" data-anime="cascade">
+        <li><span class="soin-tarif-duree">2 h</span><strong class="soin-tarif-prix" data-prix>135 €</strong></li>
+      </ul>
+      <p class="soin-actions" data-anime>
+        <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver ce soin<span class="visuellement-cache"> (nouvel onglet)</span></a>
+        <a href="/offrir?soin=pierres#composer" class="lien-fleche" data-libelle="Offrir">Offrir ce soin</a>
+      </p>
+    </div>
+  </div>
+</section>
+<section class="formules formules--soins" id="formules">
+  <div class="conteneur formules-grille">
+    <div class="formules-tete">
+      <p class="surtitre" data-anime>Formules et cure</p>
+      <h2 class="titre-section" data-anime="lignes">Une carte de massages, <em>valable 6 mois</em>.</h2>
+      <p data-anime>Trois ou cinq massages d&#39;1 h ou d&#39;1 h 30, pour les massages relaxant, sportif et Kansa Wand. Pour le drainage lymphatique, une cure de six séances.</p>
+      <figure class="media formules-image formules-image--soins" data-grok data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/pierres-formules-800.webp" srcset="/assets/images/grok/pierres-formules-480.webp 480w, /assets/images/grok/pierres-formules-800.webp 800w" sizes="(max-width: 760px) 50vw, 240px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="cure" data-anime>
+        <span class="galet galet--carte galet--chaud" aria-hidden="true"><span class="galet-chaleur"></span></span>
+        <p class="cure-nom">Cure de drainage</p>
+        <p class="cure-prix" data-prix>390 €</p>
+        <p class="cure-nombre">6 séances d&#39;1 h</p>
+        <p class="cure-texte">Puis une séance par mois, souvent conseillée pour l&#39;entretien.</p>
+      </div>
+    </div>
+    <div class="trf " data-module="tarifs-a-rouleaux" id="formules-cartes" data-conseillee-libelle="La plus avantageuse" data-choisie-libelle="Choisie">
+  <div class="trf__modes" role="radiogroup" aria-label="Durée des massages">
+    <button type="button" class="trf__mode" role="radio" data-mode="h1" aria-checked="true">Massages d&#39;1 h</button><button type="button" class="trf__mode" role="radio" data-mode="h1-30" aria-checked="false">Massages d&#39;1 h 30</button>
+  </div>
+  <ul class="trf__grille" data-effet="formule">
+    <li class="trf__formule" data-formule="3 massages">
+      <h3 class="trf__nom">3 massages</h3>
+      <p class="trf__prix"><span class="trf__montant" data-prix='{"h1":"180","h1-30":"270"}' data-prix-total>180</span><span class="trf__devise">€</span></p>
+      <p class="trf__unite" data-unite='{"h1":"soit 60 € la séance · au lieu de 195 €","h1-30":"soit 90 € la séance · au lieu de 285 €"}'>soit 60 € la séance · au lieu de 195 €</p>
+      <p class="trf__economie" data-economie='{"h1":"15 € d'économie","h1-30":"15 € d'économie"}'>15 € d&#39;économie</p>
+      <a class="bouton bouton--contour trf__choisir" href="/contact?sujet=rdv#ecrire" data-libelle="Contact">Réserver avec cette formule</a>
+    </li><li class="trf__formule" data-formule="5 massages">
+      <h3 class="trf__nom">5 massages</h3>
+      <p class="trf__prix"><span class="trf__montant" data-prix='{"h1":"300","h1-30":"450"}' data-prix-total>300</span><span class="trf__devise">€</span></p>
+      <p class="trf__unite" data-unite='{"h1":"soit 60 € la séance · au lieu de 325 €","h1-30":"soit 90 € la séance · au lieu de 475 €"}'>soit 60 € la séance · au lieu de 325 €</p>
+      <p class="trf__economie" data-economie='{"h1":"25 € d'économie","h1-30":"25 € d'économie"}'>25 € d&#39;économie</p>
+      <a class="bouton bouton--contour trf__choisir" href="/contact?sujet=rdv#ecrire" data-libelle="Contact">Réserver avec cette formule</a>
+    </li>
+  </ul>
+  <p class="trf__note">Formules utilisables sur les massages relaxant, sportif et Kansa Wand. L&#39;économie est calculée sur le prix à l&#39;unité.</p>
+</div>
+  </div>
+</section>
+<section class="precautions fond-sable" id="precautions">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>Bon à savoir</p>
+    <h2 class="titre-section" data-anime="lignes">Avant, après, <em>et quand attendre</em>.</h2>
+    <div class="precautions-grille">
+      <figure class="media precautions-photo" data-fx="parallaxe" style="--cadrage:50% 50%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/brosse-640.webp" srcset="/assets/images/brosse-400.webp 400w, /assets/images/brosse-640.webp 640w" sizes="(max-width: 760px) 60vw, 22vw" alt="Brosse de soin posée sur un drap blanc, ombres de feuillage" width="640" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="precautions-liste">
+        <details class="pli" open><summary>Avant la séance</summary><div class="pli-corps"><p>Arrivez détendu, dans une tenue confortable, bien hydraté, et évitez un repas copieux juste avant. Signalez vos douleurs, blessures ou fatigue : le massage s&#39;y adapte.</p></div></details>
+        <details class="pli"><summary>Après la séance</summary><div class="pli-corps"><p>Buvez de l&#39;eau et accordez-vous un temps calme. Une fatigue passagère peut survenir : écoutez votre corps. Après un drainage, l&#39;envie d&#39;uriner ou de transpirer peut augmenter quelques heures.</p></div></details>
+        <details class="pli"><summary>Quand reporter ou adapter</summary><div class="pli-corps"><p>Fièvre, infection, inflammation aiguë, grossesse, phlébite, cancer, troubles circulatoires importants ou pathologie grave : parlez-en avant la séance, le massage peut être adapté ou reporté.</p></div></details>
+        <p class="mention-bien-etre" data-anime>Les massages proposés sont des soins de bien-être, sans visée thérapeutique ni médicale. Ils ne remplacent pas un avis ou un traitement médical.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="appel" id="reserver">
+  <div class="appel-dessin" aria-hidden="true"><svg class="branche " viewBox="0 0 200 92" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fx="trace" data-effet="branche"><path pathLength="1" d="M8 84 C 52 74, 104 58, 194 44"/><path pathLength="1" d="M52 72 C 40 56, 42 38, 60 24 C 64 42, 60 58, 52 72 Z"/><path pathLength="1" d="M92 62 C 86 42, 96 24, 116 12 C 114 32, 106 48, 92 62 Z"/><path pathLength="1" d="M132 54 C 144 66, 160 72, 178 72 C 166 60, 150 54, 132 54 Z"/><path pathLength="1" d="M112 58 C 110 72, 102 82, 88 88 C 92 74, 100 64, 112 58 Z"/></svg><span class="galet galet--grand galet--anime" aria-hidden="true"><span class="galet-chaleur"></span></span></div>
+  <div class="conteneur appel-contenu">
+    <h2 class="appel-titre" data-anime="lignes">Vous avez choisi <em>votre soin</em> ?</h2>
+    <p class="appel-texte" data-anime>Réservez votre créneau en ligne, ou appelez Léa si vous hésitez entre deux soins.</p>
+    <p class="appel-actions" data-anime><a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener" data-survol="magnetique">Réserver une séance<span class="visuellement-cache"> (nouvel onglet)</span></a> <a class="bouton bouton--clair" href="tel:+33669273438">Appeler 06 69 27 34 38</a></p>
+    <p class="appel-adresse" data-anime>25 avenue Pierre Rousset, 48140 Le Malzieu-Ville</p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-loza-clair.png" alt="" width="357" height="303" loading="lazy">
+      <p class="pied-mention">Massages de bien-être, sans visée thérapeutique ni médicale : ils ne remplacent pas l&#39;avis d&#39;un médecin.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>25 avenue Pierre Rousset<br>48140 Le Malzieu-Ville</p>
+      <p><a href="tel:+33669273438">06 69 27 34 38</a><br><span class="selectionnable">contact@lozamassage.fr</span></p>
+      <p class="pied-rdv">Sur rendez-vous, en ligne ou par téléphone.</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/soins" data-libelle="Les soins" aria-current="page">Les soins</a></li><li><a href="/lea-et-le-cabinet" data-libelle="Léa et le cabinet">Léa et le cabinet</a></li><li><a href="/offrir" data-libelle="Offrir">Offrir</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Loza</p>
+      <ul>
+        <li><a href="https://www.instagram.com/loza_massage/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61584792073398" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de présentation : réservation et formulaires simulés.</p>
+    <p>© Loza Massage</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33669273438">Appeler</a>
+  <a class="bouton" href="https://www.sumupbookings.com/loza" target="_blank" rel="noopener">Réserver<span class="visuellement-cache"> (nouvel onglet)</span></a>
+</div>
+</body>
+</html>

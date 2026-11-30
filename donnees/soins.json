@@ -1,0 +1,47 @@
+[
+  {
+    "cle": "relaxant", "nom": "Massage relaxant", "court": "Relaxant", "image": "soin-relaxant", "cadrage": "50% 40%",
+    "accroche": "Pour relâcher les tensions et apaiser le mental.",
+    "texte": "Inspiré du massage californien et réalisé de façon intuitive : des gestes lents, fluides et enveloppants, une pression ajustée pendant la séance selon votre sensibilité et les zones qui en demandent plus.",
+    "zones": "Corps entier, sauf le visage et le ventre.",
+    "pourQui": "Quand la tête et le corps ont besoin de ralentir, pour une vraie pause rien qu'à vous.",
+    "ressenti": ["Une détente profonde", "Une sensation de légèreté", "Un temps pour revenir à ses sensations"],
+    "durees": [ { "d": "1 h", "prix": 65 }, { "d": "1 h 30", "prix": 95 }, { "d": "2 h", "prix": 125 } ]
+  },
+  {
+    "cle": "sportif", "nom": "Massage sportif", "court": "Sportif", "image": "soin-sportif", "cadrage": "50% 45%",
+    "accroche": "Un soin tonique et ciblé, avant ou après l'effort.",
+    "texte": "Pressions profondes, pétrissages et manœuvres dynamiques, avec des étirements : le travail se concentre sur une ou plusieurs zones, à une intensité réglée sur votre ressenti et votre activité.",
+    "zones": "Jambes et pieds · dos et trapèzes · bras et buste.",
+    "pourQui": "Sportifs amateurs ou confirmés, randonneurs de passage, et toutes les tensions du quotidien.",
+    "ressenti": ["Des muscles qui se relâchent", "Des mouvements plus libres", "Des jambes plus légères après la marche"],
+    "durees": [ { "d": "1 h", "prix": 65 }, { "d": "1 h 30", "prix": 95 }, { "d": "2 h", "prix": 125 } ]
+  },
+  {
+    "cle": "drainage", "nom": "Drainage lymphatique", "court": "Drainage", "image": "soin-drainage", "cadrage": "50% 50%",
+    "accroche": "Un soin doux, inspiré des méthodes Vodder et Leduc.",
+    "texte": "Des mouvements lents et rythmés, une pression légère qui suit le trajet de la lymphe, et des pompages doux : tout le corps est traité, sans pression profonde.",
+    "zones": "Corps entier.",
+    "pourQui": "Pour retrouver une sensation de légèreté ; une séance par mois est souvent conseillée pour l'entretien.",
+    "ressenti": ["Une sensation de jambes légères", "Un grand calme", "Une détente qui aide à bien dormir"],
+    "durees": [ { "d": "1 h", "prix": 65 }, { "d": "Cure de 6 séances", "prix": 390 } ]
+  },
+  {
+    "cle": "kansa", "nom": "Massage Kansa Wand", "court": "Kansa Wand", "image": "soin-kansa", "cadrage": "50% 40%",
+    "accroche": "Le rituel du visage, du crâne et du buste, inspiré de l'ayurvéda.",
+    "texte": "Un travail manuel doux et précis, puis le Kansa Wand, un outil en bois aux embouts en cuivre : des mouvements lents et circulaires qui prolongent la détente et laissent une sensation de fraîcheur.",
+    "zones": "Front, tempes, mâchoire, cuir chevelu, nuque et haut du buste.",
+    "pourQui": "Pour les mâchoires serrées, la nuque raide et les journées d'écran.",
+    "ressenti": ["Des traits détendus", "Une sensation de fraîcheur", "Un teint qui paraît reposé"],
+    "durees": [ { "d": "1 h", "prix": 65 }, { "d": "1 h 30", "prix": 95 } ]
+  },
+  {
+    "cle": "pierres", "nom": "Massage aux pierres chaudes", "court": "Pierres chaudes", "image": "pierres-dos", "cadrage": "50% 55%",
+    "accroche": "Le massage signature : du corps au visage, porté par la chaleur.",
+    "texte": "Tout le corps, avec des gestes lents et enveloppants ; les pierres chaudes accompagnent les mains et diffusent leur chaleur peu à peu. Le soin se termine sur le visage et le crâne, avec des gestes plus doux.",
+    "zones": "Corps entier, visage et cuir chevelu.",
+    "pourQui": "Pour un lâcher-prise complet, ou pour offrir le plus long des soins.",
+    "ressenti": ["Une détente profonde", "La chaleur qui enveloppe", "Un lâcher-prise du corps au visage"],
+    "durees": [ { "d": "2 h", "prix": 135 } ]
+  }
+]

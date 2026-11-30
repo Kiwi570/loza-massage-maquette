@@ -1,0 +1,348 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "logoLien": "Loza Massage, retour à l'accueil",
+    "reserver": "Réserver",
+    "reserverEnLigne": "Réserver en ligne",
+    "reserverSeance": "Réserver une séance",
+    "nouvelOnglet": "(nouvel onglet)",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "cabinet": "Le cabinet",
+    "suivre": "Suivre Loza",
+    "surRdv": "Sur rendez-vous, en ligne ou par téléphone.",
+    "retourHaut": "Retour en haut",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "maquette": "Maquette de présentation : réservation et formulaires simulés.",
+    "mentionBienEtre": "Massages de bien-être, sans visée thérapeutique ni médicale : ils ne remplacent pas l'avis d'un médecin.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "devise": "Entre pierre et peau",
+    "introLigne": "Massage bien-être",
+    "lienFleche": "→",
+    "des": "dès",
+    "euros": "€",
+    "detailSoin": "Le détail du soin",
+    "offrirSoin": "Offrir ce soin",
+    "lieuLegende": "Le Malzieu-Ville, Lozère"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Loza Massage · Massages bien-être au Malzieu-Ville (Lozère)",
+      "description": "Cabinet de massages bien-être de Léa au Malzieu-Ville : relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes. Sur rendez-vous, dès 65 € l'heure.",
+      "nav": "Accueil",
+      "partageAlt": "Loza Massage : Kansa Wand en cuivre posé sur le front d'une cliente",
+      "accroche": "Entre pierre et peau"
+    },
+    "soins": {
+      "titre": "La carte des soins · Loza Massage, Le Malzieu-Ville",
+      "description": "Massage relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes : durées, prix, déroulé et formules de 3 ou 5 massages.",
+      "nav": "Les soins",
+      "partageAlt": "Cinq pierres chaudes posées le long du dos",
+      "accroche": "Cinq massages, une carte courte"
+    },
+    "lea-et-le-cabinet": {
+      "titre": "Léa et le cabinet · Loza Massage, Le Malzieu-Ville",
+      "description": "Léa, praticienne en massages bien-être, et son cabinet de 25 m² au Malzieu-Ville : son parcours, sa façon de faire, le lieu.",
+      "nav": "Léa et le cabinet",
+      "partageAlt": "Portrait de Léa dans son cabinet",
+      "accroche": "Léa, à l'écoute du corps"
+    },
+    "offrir": {
+      "titre": "Offrir un massage · Bon cadeau Loza Massage",
+      "description": "Un bon cadeau pour un massage au choix ou un montant libre, valable 6 mois, envoyé par e-mail ou remis au cabinet du Malzieu-Ville.",
+      "nav": "Offrir",
+      "partageAlt": "Bon cadeau Loza Massage entre deux bougies",
+      "accroche": "Offrir un massage"
+    },
+    "contact": {
+      "titre": "Réserver et venir · Loza Massage, Le Malzieu-Ville",
+      "description": "Réserver une séance en ligne ou par téléphone, écrire à Léa, venir au cabinet : 25 avenue Pierre Rousset, Le Malzieu-Ville.",
+      "nav": "Contact",
+      "partageAlt": "Lampe allumée dans le cabinet de Loza Massage",
+      "accroche": "Prendre rendez-vous"
+    },
+    "404": {
+      "titre": "Page introuvable · Loza Massage",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "ouv": {
+      "surtitre": "Massages bien-être · Le Malzieu-Ville, Lozère",
+      "ligne1": "Entre pierre",
+      "ligne2a": "et",
+      "ligne2b": "peau.",
+      "intro": "Relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes : cinq massages bien-être dans un cabinet de 25 m² pensé pour ralentir.",
+      "carte": "Voir la carte des soins",
+      "info": "Dès 65 € l'heure · sur rendez-vous",
+      "bande": "Les cinq soins"
+    },
+    "lieu": {
+      "surtitre": "Le cabinet",
+      "titre": "Un lieu pour <em>se poser</em>.",
+      "texte": "Un petit cabinet au cœur du Malzieu-Ville : une lumière douce, des senteurs de bois, une musique basse, du linge chaud. On prend le temps d'arriver avant le soin, et celui de revenir à soi après.",
+      "chiffre": "25 m²",
+      "chiffreLegende": "de calme, dans le nord de la Lozère",
+      "lien": "Découvrir le cabinet"
+    },
+    "pierres": {
+      "surtitre": "La carte",
+      "titre": "Cinq soins, <em>cinq pierres</em>.",
+      "texte": "Une carte volontairement courte, pour vous aider à choisir. Chaque séance commence par un échange et s'adapte à votre ressenti.",
+      "legende": "Cinq pierres chaudes posées le long du dos : une par soin.",
+      "toutVoir": "Toute la carte des soins"
+    },
+    "formules": {
+      "surtitre": "Formules",
+      "titre": "Revenir, <em>souvent</em>.",
+      "texte": "Une carte de 3 ou 5 massages, valable 6 mois, pour les massages d'1 h ou d'1 h 30. Le prix baisse, la séance reste la même.",
+      "modes": "Durée des massages",
+      "carte": "massages",
+      "seance": "soit {prix} € la séance",
+      "economie": "{montant} € d'économie",
+      "auLieu": "au lieu de {prix} €",
+      "choisir": "Réserver avec cette formule",
+      "note": "Formules utilisables sur les massages relaxant, sportif et Kansa Wand. L'économie est calculée sur le prix à l'unité.",
+      "conseillee": "La plus avantageuse",
+      "choisie": "Choisie"
+    },
+    "lea": {
+      "surtitre": "Votre praticienne",
+      "titre": "Léa, des mains <em>et de l'écoute</em>.",
+      "texte": "Après des années de communication digitale et de photographie, Léa a choisi de revenir au corps et aux sensations. Chaque séance part d'une intention : relâcher, récupérer, ralentir.",
+      "citation": "J'avais envie de revenir à l'essentiel, au contact direct, à l'écoute, au moment présent.",
+      "auteur": "Léa",
+      "lien": "Le parcours de Léa"
+    },
+    "seance": {
+      "surtitre": "Comment ça se passe",
+      "titre": "Une séance, <em>trois temps</em>.",
+      "t1": "Arriver",
+      "t1texte": "Un temps d'accueil et d'échange : vos attentes, vos tensions, votre forme du jour. À la première visite, un court questionnaire.",
+      "t2": "Le soin",
+      "t2texte": "Sur la table, au calme : la pression, le rythme et les zones s'ajustent pendant la séance, selon ce que vous ressentez.",
+      "t3": "Revenir à soi",
+      "t3texte": "Un moment de transition pour se rhabiller doucement et boire un verre d'eau, avant de reprendre la route.",
+      "conseil": "Avant : boire de l'eau et éviter un repas copieux. Après : s'accorder un temps calme.",
+      "lien": "Avant, après, précautions"
+    },
+    "offrir": {
+      "surtitre": "Bon cadeau",
+      "titre": "Offrir <em>une pause</em>.",
+      "texte": "Un bon pour le massage de votre choix ou pour un montant libre, valable 6 mois. Il est envoyé par e-mail ou remis en main propre au cabinet.",
+      "point1": "Massage au choix ou montant libre",
+      "point2": "Valable 6 mois",
+      "point3": "Par e-mail ou remis au cabinet",
+      "action": "Composer un bon cadeau"
+    },
+    "appel": {
+      "titre": "Votre séance <em>vous attend</em>.",
+      "texte": "Réservez en ligne en choisissant votre soin et votre créneau, ou appelez Léa.",
+      "adresse": "25 avenue Pierre Rousset · Le Malzieu-Ville"
+    }
+  },
+  "soins": {
+    "ouv": {
+      "surtitre": "La carte des soins",
+      "titre": "Cinq massages, <em>une carte courte</em>.",
+      "intro": "De 65 € l'heure au soin signature de 2 h aux pierres chaudes. Chaque séance commence par un échange, puis s'adapte à votre ressenti.",
+      "info": "Formules de 3 ou 5 massages, valables 6 mois",
+      "regionEventail": "Les cinq soins"
+    },
+    "soin": {
+      "zones": "Zones",
+      "pourQui": "Pour qui",
+      "ressenti": "Ce que l'on ressent souvent",
+      "tarifs": "Durées et tarifs",
+      "reserver": "Réserver ce soin"
+    },
+    "formules": {
+      "surtitre": "Formules et cure",
+      "titre": "Une carte de massages, <em>valable 6 mois</em>.",
+      "texte": "Trois ou cinq massages d'1 h ou d'1 h 30, pour les massages relaxant, sportif et Kansa Wand. Pour le drainage lymphatique, une cure de six séances.",
+      "cure": "Cure de drainage",
+      "cureNombre": "6 séances d'1 h",
+      "cureTexte": "Puis une séance par mois, souvent conseillée pour l'entretien."
+    },
+    "precautions": {
+      "surtitre": "Bon à savoir",
+      "titre": "Avant, après, <em>et quand attendre</em>.",
+      "avant": "Avant la séance",
+      "avantTexte": "Arrivez détendu, dans une tenue confortable, bien hydraté, et évitez un repas copieux juste avant. Signalez vos douleurs, blessures ou fatigue : le massage s'y adapte.",
+      "apres": "Après la séance",
+      "apresTexte": "Buvez de l'eau et accordez-vous un temps calme. Une fatigue passagère peut survenir : écoutez votre corps. Après un drainage, l'envie d'uriner ou de transpirer peut augmenter quelques heures.",
+      "contre": "Quand reporter ou adapter",
+      "contreTexte": "Fièvre, infection, inflammation aiguë, grossesse, phlébite, cancer, troubles circulatoires importants ou pathologie grave : parlez-en avant la séance, le massage peut être adapté ou reporté.",
+      "mention": "Les massages proposés sont des soins de bien-être, sans visée thérapeutique ni médicale. Ils ne remplacent pas un avis ou un traitement médical."
+    },
+    "appel": {
+      "titre": "Vous avez choisi <em>votre soin</em> ?",
+      "texte": "Réservez votre créneau en ligne, ou appelez Léa si vous hésitez entre deux soins."
+    }
+  },
+  "lea": {
+    "ouv": {
+      "surtitre": "Votre praticienne",
+      "titre": "Léa, <em>à l'écoute</em> du corps.",
+      "texte": "Au Malzieu-Ville, Léa reçoit dans un petit cabinet chaleureux, pensé pour ralentir.",
+      "info": "Cabinet ouvert en 2025 · sur rendez-vous",
+      "alt": "Portrait de Léa, praticienne de Loza Massage"
+    },
+    "parcours": {
+      "surtitre": "Son parcours",
+      "titre": "Des écrans <em>au toucher</em>.",
+      "e1": "Indépendante",
+      "e1texte": "D'abord la communication digitale, en freelance, à son rythme.",
+      "e2": "2020",
+      "e2texte": "Community manager et photographe : deux métiers créatifs, complémentaires.",
+      "e3": "Le massage",
+      "e3texte": "Le besoin de sens, loin des écrans, l'amène au corps et aux sensations. Le massage s'impose comme une évidence.",
+      "citation": "J'avais envie de revenir à l'essentiel, au contact direct, à l'écoute, au moment présent."
+    },
+    "facon": {
+      "surtitre": "Sa façon de faire",
+      "titre": "Ici, on ne choisit pas <em>simplement un massage</em>.",
+      "p1": "Une intention",
+      "p1texte": "Chaque séance part de ce que vous venez chercher : relâcher les tensions, récupérer, ralentir, apaiser le mental.",
+      "p2": "Un toucher qui s'adapte",
+      "p2texte": "La pression, le rythme et les zones évoluent pendant la séance, au fil de votre ressenti.",
+      "p3": "Une carte courte",
+      "p3texte": "Cinq soins seulement, pour vous aider à choisir plutôt que multiplier les options."
+    },
+    "cabinet": {
+      "surtitre": "Le cabinet",
+      "titre": "25 m² <em>de calme</em>.",
+      "texte": "L'accueil, la chaleur, les textures, les odeurs et la musique font partie du soin. Papier peint doux, linge épais, lampe allumée, Palo Santo : tout est là pour que le corps comprenne qu'il peut lâcher."
+    },
+    "appel": {
+      "titre": "Venez <em>faire connaissance</em>.",
+      "texte": "La première séance commence par un échange : dites à Léa ce que vous venez chercher."
+    }
+  },
+  "offrir": {
+    "ouv": {
+      "surtitre": "Bon cadeau",
+      "titre": "Offrir <em>un massage</em>.",
+      "texte": "Pour un anniversaire, une fête ou sans raison : un bon pour le soin de votre choix ou pour un montant libre.",
+      "action": "Composer le bon",
+      "info": "Valable 6 mois · par e-mail ou remis au cabinet"
+    },
+    "composer": {
+      "surtitre": "Composer",
+      "titre": "Votre bon, <em>en direct</em>.",
+      "texte": "Choisissez un soin ou un montant, ajoutez un prénom et un mot : le bon se prépare sous vos yeux.",
+      "montant": "Le soin ou le montant",
+      "libre": "Montant libre",
+      "libreAide": "Montant libre, en euros (de 20 à 500)",
+      "quantite": "Nombre de bons",
+      "moins": "Un bon de moins",
+      "plus": "Un bon de plus",
+      "pour": "Pour",
+      "de": "De la part de",
+      "mot": "Un petit mot",
+      "reste": "caractères au plus",
+      "total": "Total",
+      "offrir": "Préparer ce bon cadeau",
+      "autre": "Composer un autre bon",
+      "type": "Bon cadeau",
+      "maison": "Loza Massage",
+      "ticket": "Un bon de 65 €",
+      "simule": "Simulation : rien n'a été commandé. Pour recevoir ce bon, appelez Léa au 06 69 27 34 38 ou écrivez-lui : elle vous l'envoie par e-mail ou le prépare au cabinet.",
+      "jsPour": "Pour {pour}",
+      "jsDe": "De la part de {de}",
+      "jsTicketUn": "Un bon de {montant}",
+      "jsTicket": "{n} bons de {montant} · total {total}",
+      "jsAnnonce": "Total : {total}",
+      "jsUn": "un bon de {montant}",
+      "jsPlusieurs": "{n} bons de {montant}",
+      "jsPourQui": " pour {pour}",
+      "jsStatut": "Bon prêt : {quoi}{pourQui}, total {total}. {simule}",
+      "jsPreparation": "Préparation du bon…",
+      "jsErreur": "Choisissez un montant entre {min} et {max} €.",
+      "jsEchec": "Le bon n'a pas pu être préparé. Réessayez dans un instant."
+    },
+    "etapes": {
+      "surtitre": "Comment ça marche",
+      "titre": "Trois étapes, <em>aucun souci</em>.",
+      "e1": "Vous choisissez",
+      "e1texte": "Un soin précis ou un montant libre, que la personne utilisera comme elle veut.",
+      "e2": "Léa prépare le bon",
+      "e2texte": "Vous la contactez par téléphone ou par e-mail ; elle prépare le bon à son nom.",
+      "e3": "Vous l'offrez",
+      "e3texte": "Envoyé par e-mail ou remis en main propre au cabinet. Il est valable 6 mois."
+    },
+    "questions": {
+      "surtitre": "Questions",
+      "titre": "Ce qu'on demande <em>souvent</em>.",
+      "q1": "Combien de temps le bon est-il valable ?",
+      "r1": "Six mois à partir de sa date d'émission.",
+      "q2": "La personne peut-elle choisir son soin ?",
+      "r2": "Oui, avec un bon d'un montant libre : elle choisit le massage qui lui convient et réserve son créneau.",
+      "q3": "Comment le bon est-il remis ?",
+      "r3": "Par e-mail, ou en main propre au cabinet du Malzieu-Ville, au choix.",
+      "q4": "Peut-on offrir une formule de plusieurs massages ?",
+      "r4": "Parlez-en à Léa : les cartes de 3 ou 5 massages existent pour les massages d'1 h et d'1 h 30."
+    },
+    "appel": {
+      "titre": "Une question <em>sur un bon</em> ?",
+      "texte": "Léa vous répond par téléphone ou par e-mail, et prépare le bon à votre place."
+    }
+  },
+  "contact": {
+    "ouv": {
+      "surtitre": "Contact et réservation",
+      "titre": "Prendre <em>rendez-vous</em>.",
+      "texte": "Les séances se font uniquement sur rendez-vous. Le plus simple : réserver en ligne.",
+      "enLigne": "Réserver en ligne",
+      "enLigneTexte": "Choisissez votre soin et votre créneau, en quelques clics.",
+      "telephone": "Appeler Léa",
+      "telephoneTexte": "Elle vous répond entre deux séances, ou vous rappelle.",
+      "info": "25 avenue Pierre Rousset, Le Malzieu-Ville",
+      "alt": "Lampe allumée dans le cabinet"
+    },
+    "ecrire": {
+      "surtitre": "Écrire",
+      "titre": "Un message <em>pour Léa</em>.",
+      "texte": "Une question sur un soin, une contre-indication, un bon cadeau : écrivez, Léa vous répond.",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "sujet": "Je souhaite…",
+      "sujetRdv": "Réserver un massage",
+      "sujetCadeau": "Offrir un bon cadeau",
+      "sujetQuestion": "Poser une question",
+      "soin": "Le soin qui m'intéresse",
+      "soinAucun": "Je ne sais pas encore",
+      "message": "Votre message",
+      "donnees": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.",
+      "envoyer": "Envoyer le message",
+      "email2": "Ou directement :"
+    },
+    "venir": {
+      "surtitre": "Venir",
+      "titre": "Au cœur de la <em>Margeride</em>.",
+      "texte": "Le cabinet est au Malzieu-Ville, dans le nord de la Lozère : pour les gens d'ici comme pour ceux qui passent par le plateau, à pied ou en voiture.",
+      "plans": "Ouvrir l'itinéraire",
+      "eline": "Au cabinet, aussi",
+      "elineTexte": "Éline Stora, hypnothérapeute, reçoit au cabinet le lundi matin et le lundi dès 18 h, le mardi matin et le samedi après-midi.",
+      "elineTel": "06 63 93 71 00"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page s'est <em>un peu trop détendue</em>.",
+    "texte": "Elle n'existe pas ou plus. La carte des soins, elle, est toujours là.",
+    "retour": "Revenir à l'accueil",
+    "soins": "Voir les soins"
+  }
+}

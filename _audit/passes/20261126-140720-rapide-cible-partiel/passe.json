@@ -1,0 +1,15 @@
+{
+ "id": "20261126-140720-rapide-cible-partiel",
+ "date": "2026-11-26T14:08:12.172Z",
+ "niveau": "rapide",
+ "pages": "/,/soins,/lea-et-le-cabinet,/offrir,/contact,/404",
+ "etapes": [
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 6,
+ "aRegarder": 3,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

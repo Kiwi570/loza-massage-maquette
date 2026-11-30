@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-30T13:56:44.363Z",
+  "plan": "/home/claude/loza-massage-maquette/plan-images.json",
+  "attendus": 6,
+  "recus": 6,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "pierres-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "fichier": "pierres-appel-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "fichier": "pierres-formules.jpg",
+      "problemes": [
+        "ratio 0.67 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "fichier": "margeride.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "fichier": "margeride-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "fichier": "galet-404.jpg",
+      "problemes": [
+        "ratio 0.67 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/pierres-appel",
+      "attendu": "pierres-appel.jpg",
+      "fichier": "pierres-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "nom": "grok/pierres-appel",
+      "mobile": true,
+      "attendu": "pierres-appel-mobile.jpg",
+      "fichier": "pierres-appel-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "nom": "grok/pierres-formules",
+      "attendu": "pierres-formules.jpg",
+      "fichier": "pierres-formules.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.67 au lieu de 1168×784"
+      ],
+      "indications": [],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "nom": "grok/margeride",
+      "attendu": "margeride.jpg",
+      "fichier": "margeride.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    },
+    {
+      "nom": "grok/margeride",
+      "mobile": true,
+      "attendu": "margeride-mobile.jpg",
+      "fichier": "margeride-mobile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "nom": "grok/galet-404",
+      "attendu": "galet-404.jpg",
+      "fichier": "galet-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.67 au lieu de 1168×784"
+      ],
+      "indications": [],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
+    }
+  ]
+}

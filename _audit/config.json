@@ -1,0 +1,25 @@
+{
+  "siteActuel": "www.lozamassage.fr",
+  "pagesTypes": [
+    "/",
+    "/soins",
+    "/lea-et-le-cabinet",
+    "/offrir",
+    "/contact"
+  ],
+  "effets": [
+    "cinq-pierres",
+    "fumee",
+    "vapeur",
+    "formule",
+    "branche",
+    "eventail",
+    "galet-portrait",
+    "carte-cadeau",
+    "lampe",
+    "lueur"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
+}

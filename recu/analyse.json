@@ -1,0 +1,4528 @@
+{
+  "dossier": "/Users/paul/Downloads/loza-massage-recu",
+  "date": "2026-11-26T13:17:50.881Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "logo.png",
+      "ecarter": "lea-reyne.jpg",
+      "type": "doublon",
+      "distance": 6,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 18008,
+      "transparence": true,
+      "sujet": {
+        "x": 22,
+        "y": 27.3,
+        "l": 56.7,
+        "h": 53,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        54
+      ],
+      "cadrage_css": "51% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 57.6,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "LOZa · ENTRE PIERRE ET PEAU",
+        "blocs": 2,
+        "surface": 14.1,
+        "details": [
+          {
+            "texte": "LOZa",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENTRE PIERRE ET PEAU",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "08080e0c22230b02",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 23923,
+      "transparence": true,
+      "sujet": {
+        "x": 24.1,
+        "y": 18.4,
+        "l": 53.1,
+        "h": 64.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 4.9,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "DEPUIS · 2025 · LOZa · ENTRE PIERRE ET PEAU",
+        "blocs": 4,
+        "surface": 14.5,
+        "details": [
+          {
+            "texte": "DEPUIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "2025",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOZa",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ENTRE PIERRE ET PEAU",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "00022a4822220800",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "drapeau": "logo",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 35184,
+      "transparence": true,
+      "sujet": {
+        "x": 24.9,
+        "y": 18.9,
+        "l": 52.4,
+        "h": 63.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "DEPUIS · 2025 · LOZa · ENTRE PIERRE ET PEAU",
+        "blocs": 4,
+        "surface": 14.6,
+        "details": [
+          {
+            "texte": "DEPUIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "2025",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LOZa",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ENTRE PIERRE ET PEAU",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme gauche/haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "logo-64.jpg",
+      "nom": "logo-64",
+      "drapeau": "logo",
+      "largeur": 64,
+      "hauteur": 64,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 1865,
+      "transparence": false,
+      "sujet": {
+        "x": 5.7,
+        "y": 23.1,
+        "l": 76.7,
+        "h": 70,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        49
+      ],
+      "cadrage_css": "50% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 70.1,
+        "bruit": 1.66,
+        "compression": 1.7,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2393334f2b52261d",
+      "drapeaux": [
+        "logo",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "recuperation-apres-randonnee-margeride.jpg",
+      "nom": "recuperation-apres-randonnee-margeride",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 489690,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 39.7,
+        "l": 22.1,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        52
+      ],
+      "cadrage_css": "39% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 74.2,
+        "bruit": 0.89,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fcfcbc78f8c60e52",
+      "drapeaux": [
+        "lieu",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps.jpg",
+      "nom": "massages-visage-corps",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 299288,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 36.8,
+        "l": 23.5,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        49
+      ],
+      "cadrage_css": "40% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 13.6,
+        "bruit": 0.62,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fce434b4969f8c2c",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-2.jpg",
+      "nom": "massages-visage-corps-2",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 337629,
+      "transparence": false,
+      "sujet": {
+        "x": 26.7,
+        "y": 16.5,
+        "l": 30.6,
+        "h": 26.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        28
+      ],
+      "cadrage_css": "42% 28%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.6,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5058584c191c0834",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-3.jpg",
+      "nom": "massages-visage-corps-3",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 216255,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        59,
+        45
+      ],
+      "cadrage_css": "59% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 10.1,
+        "bruit": 0.47,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fcd899919b80a483",
+      "drapeaux": [
+        "lieu",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-4.jpg",
+      "nom": "massages-visage-corps-4",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 229439,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 22.4,
+        "l": 92.1,
+        "h": 63.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        47
+      ],
+      "cadrage_css": "45% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 10.3,
+        "bruit": 0.48,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "beb537f3c6dee58c",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-5.jpg",
+      "nom": "massages-visage-corps-5",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 291107,
+      "transparence": false,
+      "sujet": {
+        "x": 15.7,
+        "y": 0,
+        "l": 38.1,
+        "h": 33.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        35,
+        6
+      ],
+      "cadrage_css": "35% 6%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 10.8,
+        "bruit": 0.44,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b8b4b0785cbd7cf2",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "decouvrez-cures-formules.jpg",
+      "nom": "decouvrez-cures-formules",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 341831,
+      "transparence": false,
+      "sujet": {
+        "x": 29.3,
+        "y": 0,
+        "l": 56.2,
+        "h": 91.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        44
+      ],
+      "cadrage_css": "51% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 29.3,
+        "bruit": 0.88,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "UN BON CADEAU · POUR : · D'UN MONTANT DE : · DE LA PART DE : · 25 Avenue Pierre Rousset, · 48140 Le Malzieu-Ville · contact@lozamassage.fr · www.lozamassage.fr ",
+        "blocs": 12,
+        "surface": 4.9,
+        "details": [
+          {
+            "texte": "UN BON CADEAU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D'UN MONTANT DE :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA PART DE :",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "25 Avenue Pierre Rousset,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "48140 Le Malzieu-Ville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "contact@lozamassage.fr",
+            "niveau": "document"
+          },
+          {
+            "texte": "www.lozamassage.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "RÉSERVATION AU 06.69.27.34.38",
+            "niveau": "document"
+          },
+          {
+            "texte": "Ce bon ne sera plus valable après sa date",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EXPIRE LES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "piration. Merci de pronore vos «spositone & «ож",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c2c3c1b1313270bc",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "lieu-imagine-ressource-corps.jpg",
+      "nom": "lieu-imagine-ressource-corps",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 185031,
+      "transparence": false,
+      "sujet": {
+        "x": 17.2,
+        "y": 37.6,
+        "l": 39.2,
+        "h": 31.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        50
+      ],
+      "cadrage_css": "38% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 9.2,
+        "bruit": 0.42,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0c0c0e0e0e06458",
+      "drapeaux": [
+        "lieu",
+        "calme haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "carte-cadeau-vous-attends.jpg",
+      "nom": "carte-cadeau-vous-attends",
+      "drapeau": "plat",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 283692,
+      "transparence": false,
+      "sujet": {
+        "x": 9,
+        "y": 36.6,
+        "l": 84.5,
+        "h": 44.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        53
+      ],
+      "cadrage_css": "46% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 26,
+        "bruit": 0.63,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fe7a1a23c6c4a062",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "ame-cabinet.jpg",
+      "nom": "ame-cabinet",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 331114,
+      "transparence": false,
+      "sujet": {
+        "x": 21.8,
+        "y": 14.3,
+        "l": 29.5,
+        "h": 26.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        37,
+        26
+      ],
+      "cadrage_css": "37% 26%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 19.6,
+        "bruit": 0.54,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5010195c191c0826",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "qu-est-est-vraiment.jpg",
+      "nom": "qu-est-est-vraiment",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1331,
+      "ratio": "3:2",
+      "ratio_valeur": 1.503,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 325150,
+      "transparence": false,
+      "sujet": {
+        "x": 22.5,
+        "y": 0.1,
+        "l": 77.1,
+        "h": 99.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 20.9,
+        "bruit": 0.49,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c1d1d29290c1d0d6",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "ame-cabinet-2.jpg",
+      "nom": "ame-cabinet-2",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 237883,
+      "transparence": false,
+      "sujet": {
+        "x": 37.2,
+        "y": 22.6,
+        "l": 40,
+        "h": 68.1,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        57,
+        55
+      ],
+      "cadrage_css": "57% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 15.4,
+        "bruit": 0.4,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "72ed2c7dfcdccdd8",
+      "drapeaux": [
+        "lieu",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "massage-bien-etre-sportif.jpg",
+      "nom": "massage-bien-etre-sportif",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 167220,
+      "transparence": false,
+      "sujet": {
+        "x": 25.9,
+        "y": 9.9,
+        "l": 42.7,
+        "h": 81.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        53
+      ],
+      "cadrage_css": "47% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 11,
+        "bruit": 0.28,
+        "compression": 1.61,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e1e4faecbc3464ce",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-6.jpg",
+      "nom": "massages-visage-corps-6",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 76286,
+      "transparence": false,
+      "sujet": {
+        "x": 12.9,
+        "y": 36.3,
+        "l": 87.1,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        53
+      ],
+      "cadrage_css": "50% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.84,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 2,
+        "bruit": 0.15,
+        "compression": 0.88,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c3e3979692c87412",
+      "drapeaux": [
+        "lieu",
+        "floue",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "massages-visage-corps-7.jpg",
+      "nom": "massages-visage-corps-7",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 106411,
+      "transparence": false,
+      "sujet": {
+        "x": 15.4,
+        "y": 30.8,
+        "l": 82.7,
+        "h": 58.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        57,
+        62
+      ],
+      "cadrage_css": "57% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 3.1,
+        "bruit": 0.24,
+        "compression": 0.93,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "dafb73773773f3a9",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "floue",
+        "calme haut/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "lieu-imagine-ressource-corps-2.jpg",
+      "nom": "lieu-imagine-ressource-corps-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 121816,
+      "transparence": false,
+      "sujet": {
+        "x": 4.6,
+        "y": 0.1,
+        "l": 72.4,
+        "h": 99.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        55
+      ],
+      "cadrage_css": "49% 55%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 3.7,
+        "bruit": 0.35,
+        "compression": 1.45,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b9b1b19092d16131",
+      "drapeaux": [
+        "lieu",
+        "floue"
+      ]
+    },
+    {
+      "fichier": "massage-bien-etre-malzieu.jpg",
+      "nom": "massage-bien-etre-malzieu",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 203312,
+      "transparence": false,
+      "sujet": {
+        "x": 30.6,
+        "y": 0,
+        "l": 57.6,
+        "h": 92.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        59,
+        45
+      ],
+      "cadrage_css": "59% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 10.1,
+        "bruit": 0.38,
+        "compression": 1.52,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "88aca8929e849098",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "lieu-imagine-ressource-corps-3.webp",
+      "nom": "lieu-imagine-ressource-corps-3",
+      "drapeau": "lieu",
+      "largeur": 1358,
+      "hauteur": 1020,
+      "ratio": "4:3",
+      "ratio_valeur": 1.331,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 1829828,
+      "transparence": false,
+      "sujet": {
+        "x": 35.6,
+        "y": 49.1,
+        "l": 34.1,
+        "h": 45.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        60
+      ],
+      "cadrage_css": "51% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 32.2,
+        "bruit": 1.47,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1b1b1b173131cfc5",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "carte-visite-loza-massage.png",
+      "nom": "carte-visite-loza-massage",
+      "drapeau": "plat",
+      "largeur": 768,
+      "hauteur": 768,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 89273,
+      "transparence": true,
+      "sujet": {
+        "x": 15.5,
+        "y": 13.2,
+        "l": 66.9,
+        "h": 70.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 33.7,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0c0e0f4b081c4e00",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "calme bas/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "cabinet-loza-massage-malzieu.jpg",
+      "nom": "cabinet-loza-massage-malzieu",
+      "drapeau": "lieu",
+      "largeur": 1334,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 246488,
+      "transparence": false,
+      "sujet": {
+        "x": 18.3,
+        "y": 33.8,
+        "l": 65.5,
+        "h": 34.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        48
+      ],
+      "cadrage_css": "48% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 18.4,
+        "bruit": 0.69,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5e9880141393783c",
+      "drapeaux": [
+        "lieu",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram.webp",
+      "nom": "me-suivre-instagram",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7982,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 1.5,
+        "l": 58.8,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        25
+      ],
+      "cadrage_css": "49% 25%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 14.7,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Le Malzieu-Ville · ORTIZET · Rte de Saint-Chély",
+        "blocs": 3,
+        "surface": 11.5,
+        "details": [
+          {
+            "texte": "Le Malzieu-Ville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ORTIZET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte de Saint-Chély",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "900c080825208090",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-2.webp",
+      "nom": "me-suivre-instagram-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 3452,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 14.7,
+        "l": 41.2,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        40
+      ],
+      "cadrage_css": "56% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 3.7,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0000000001021000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-3.webp",
+      "nom": "me-suivre-instagram-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6080,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 36.8,
+        "l": 36.8,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        51
+      ],
+      "cadrage_css": "46% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 10.5,
+        "bruit": 0.15,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Saint-Pierre-le-Vieux",
+        "blocs": 1,
+        "surface": 3.7,
+        "details": [
+          {
+            "texte": "Saint-Pierre-le-Vieux",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4808016042140402",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-4.webp",
+      "nom": "me-suivre-instagram-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11724,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 14.7,
+        "l": 51.5,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        36
+      ],
+      "cadrage_css": "51% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 3.9,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "016242a0a8888090",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-5.webp",
+      "nom": "me-suivre-instagram-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4646,
+      "transparence": false,
+      "sujet": {
+        "x": 42.6,
+        "y": 44.1,
+        "l": 30.9,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        54
+      ],
+      "cadrage_css": "58% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.99,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 3.8,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LA VIALETTE · L'EST",
+        "blocs": 2,
+        "surface": 2.2,
+        "details": [
+          {
+            "texte": "LA VIALETTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'EST",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1001020211100b00",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme gauche/haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-6.webp",
+      "nom": "me-suivre-instagram-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7412,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 7.4,
+        "l": 45.6,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        33
+      ],
+      "cadrage_css": "32% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 19.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "50c28880b1c54141",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-7.webp",
+      "nom": "me-suivre-instagram-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 3892,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 8.8,
+        "l": 30.9,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        36
+      ],
+      "cadrage_css": "49% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.96,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 3.6,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8949914841015180",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-8.webp",
+      "nom": "me-suivre-instagram-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7056,
+      "transparence": false,
+      "sujet": {
+        "x": 42.2,
+        "y": 11.7,
+        "l": 37.3,
+        "h": 30.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        30
+      ],
+      "cadrage_css": "52% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 15.5,
+        "bruit": 0.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "MONTRUFFET · ECHAILLES · pte de Saint-Al",
+        "blocs": 3,
+        "surface": 6.8,
+        "details": [
+          {
+            "texte": "MONTRUFFET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ECHAILLES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pte de Saint-Al",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "80a1708400008080",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-9.webp",
+      "nom": "me-suivre-instagram-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5854,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 45.6,
+        "l": 25,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        56
+      ],
+      "cadrage_css": "45% 56%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.95,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 4.3,
+        "bruit": 0.13,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "L'ESTIVALET",
+        "blocs": 1,
+        "surface": 1.7,
+        "details": [
+          {
+            "texte": "L'ESTIVALET",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2808108420320841",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "texte décoratif",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-10.webp",
+      "nom": "me-suivre-instagram-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7522,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 22.1,
+        "l": 60.3,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        38
+      ],
+      "cadrage_css": "44% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 15.6,
+        "bruit": 0.18,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LE VILLERET · La Truyère · Rte de Saint-Alban · VILL",
+        "blocs": 4,
+        "surface": 15.6,
+        "details": [
+          {
+            "texte": "LE VILLERET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Truyère",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Rte de Saint-Alban",
+            "niveau": "marque"
+          },
+          {
+            "texte": "VILL",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c042089c5d0a0842",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-11.webp",
+      "nom": "me-suivre-instagram-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13396,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 26.5,
+        "l": 27.9,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        49
+      ],
+      "cadrage_css": "42% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.27,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Rte de · Saugues · Rte de Saint-Léger du Malieu · PERDEZUN · La Truyère",
+        "blocs": 5,
+        "surface": 22.7,
+        "details": [
+          {
+            "texte": "Rte de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saugues",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte de Saint-Léger du Malieu",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PERDEZUN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Truyère",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "40402025204b4223",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-12.webp",
+      "nom": "me-suivre-instagram-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 9994,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 29.4,
+        "l": 54.4,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        58
+      ],
+      "cadrage_css": "62% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 21.6,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LA VAISSIÈR · NOIRE",
+        "blocs": 2,
+        "surface": 2.6,
+        "details": [
+          {
+            "texte": "LA VAISSIÈR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NOIRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "214a288880a1ce4a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-13.webp",
+      "nom": "me-suivre-instagram-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5264,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 45.9,
+        "l": 38.7,
+        "h": 21.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        21,
+        52
+      ],
+      "cadrage_css": "21% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 8.1,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LE ROUVEYRET",
+        "blocs": 1,
+        "surface": 1.8,
+        "details": [
+          {
+            "texte": "LE ROUVEYRET",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0001228c88084902",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "me-suivre-instagram-14.webp",
+      "nom": "me-suivre-instagram-14",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5774,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 11.8,
+        "l": 80.9,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        33
+      ],
+      "cadrage_css": "42% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 10.8,
+        "bruit": 0.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ORFEUILLE · MAZEYRAC",
+        "blocs": 2,
+        "surface": 2.7,
+        "details": [
+          {
+            "texte": "ORFEUILLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MAZEYRAC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2000481405214841",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "experience-loza-massage-accueil.jpg",
+      "nom": "experience-loza-massage-accueil",
+      "drapeau": "portrait",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 183434,
+      "transparence": false,
+      "sujet": {
+        "x": 67.3,
+        "y": 0,
+        "l": 32.7,
+        "h": 40,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        90,
+        16
+      ],
+      "cadrage_css": "90% 16%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 9.9,
+        "bruit": 0.31,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0e0e88885e4dcfe",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "rencontre-fondatrice.jpg",
+      "nom": "rencontre-fondatrice",
+      "drapeau": "portrait",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 213333,
+      "transparence": false,
+      "sujet": {
+        "x": 13.6,
+        "y": 5.6,
+        "l": 75.5,
+        "h": 53.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        34
+      ],
+      "cadrage_css": "51% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 13.7,
+        "bruit": 0.5,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d89c9496d7c5a4b0",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "experience-loza-massage-accueil-2.jpg",
+      "nom": "experience-loza-massage-accueil-2",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 216618,
+      "transparence": false,
+      "sujet": {
+        "x": 10.5,
+        "y": 5.8,
+        "l": 70.6,
+        "h": 85.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.51,
+        "compression": 1.32,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Loza · ANAMNÈSE · Informations du Client & Consentement · Nom · Date de naissance · Ghersy · Adresse Postale · Téléphone · J'autorise LOZA MASSAGE à collecter ·",
+        "blocs": 24,
+        "surface": 9.8,
+        "details": [
+          {
+            "texte": "Loza",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ANAMNÈSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Informations du Client & Consentement",
+            "niveau": "document"
+          },
+          {
+            "texte": "Nom",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Date de naissance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ghersy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Adresse Postale",
+            "niveau": "document"
+          },
+          {
+            "texte": "Téléphone",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "J'autorise LOZA MASSAGE à collecter",
+            "niveau": "marque"
+          },
+          {
+            "texte": "du suivi des prestations, conformén",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HABITUDES SPORTIVES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Type de sport:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "70f0f2e6f6f4b0a0",
+      "drapeaux": [
+        "portrait",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "massage-bien-etre-lozere.jpg",
+      "nom": "massage-bien-etre-lozere",
+      "drapeau": "portrait",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 288110,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 37.9,
+        "l": 59.1,
+        "h": 34.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        53
+      ],
+      "cadrage_css": "34% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 11.3,
+        "bruit": 0.64,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LEUROT, · DE LA SORCIERE · Éditions CONTRE-DIRES · Le pett Crade des Eure · terre · RÉCONFET · 10 K",
+        "blocs": 7,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "LEUROT,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "DE LA SORCIERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Éditions CONTRE-DIRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le pett Crade des Eure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "terre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RÉCONFET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "10 K",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1111d3cbe9699b38",
+      "drapeaux": [
+        "portrait",
+        "document lisible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "experience-loza-massage-accueil-3.jpg",
+      "nom": "experience-loza-massage-accueil-3",
+      "drapeau": "portrait",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 264784,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.7,
+        "l": 80.5,
+        "h": 57.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 32.9,
+        "bruit": 1.02,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR L'ACHAT DE 9 MASSAGES, LE 10EME EST OFFERT · (MASSAGE D'1H) · 1 RENDEZ-VOUS = 1 TAMPON · Carte nominative, non échangeable et non cessible. · Nom & Prénom ",
+        "blocs": 6,
+        "surface": 1.9,
+        "details": [
+          {
+            "texte": "POUR L'ACHAT DE 9 MASSAGES, LE 10EME EST OFFERT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(MASSAGE D'1H)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 RENDEZ-VOUS = 1 TAMPON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Carte nominative, non échangeable et non cessible.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nom & Prénom :",
+            "niveau": "document"
+          },
+          {
+            "texte": "PRISE DE RENDEZ-VOUS AU : 06.69.27.34.38",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "142c6443c41c98c8",
+      "drapeaux": [
+        "portrait",
+        "visage",
+        "document lisible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "seance-massage-pierres-chaudes.jpg",
+      "nom": "seance-massage-pierres-chaudes",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 223583,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 22.1,
+        "l": 23.5,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        35
+      ],
+      "cadrage_css": "51% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.46,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6cec8cc0c81c78e0",
+      "drapeaux": [
+        "autre",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "tarifs-formules.jpg",
+      "nom": "tarifs-formules",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 228846,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 1.6,
+        "l": 77.5,
+        "h": 82.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        43
+      ],
+      "cadrage_css": "41% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 11.4,
+        "bruit": 0.42,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6474ccc6cc189bd8",
+      "drapeaux": [
+        "produit",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "palo-santo-feu.jpg",
+      "nom": "palo-santo-feu",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 336776,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 23.5,
+        "l": 36.8,
+        "h": 60.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        57
+      ],
+      "cadrage_css": "46% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.66,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 14.4,
+        "bruit": 0.46,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4ece4e4eecbce680",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "carte-visite-loza-massage-2.png",
+      "nom": "carte-visite-loza-massage-2",
+      "drapeau": "plat",
+      "largeur": 768,
+      "hauteur": 768,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 87090,
+      "transparence": true,
+      "sujet": {
+        "x": 19.9,
+        "y": 13.9,
+        "l": 55.7,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        34
+      ],
+      "cadrage_css": "49% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 17.3,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "080e0f2d02070400",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "seance-massage-kansa-wand.jpg",
+      "nom": "seance-massage-kansa-wand",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 196563,
+      "transparence": false,
+      "sujet": {
+        "x": 5.5,
+        "y": 26.8,
+        "l": 94.5,
+        "h": 73.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        74,
+        78
+      ],
+      "cadrage_css": "74% 78%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 7.4,
+        "bruit": 0.42,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "72377ee9e97e7bb9",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "massage-relaxant-malzieu-ville.jpg",
+      "nom": "massage-relaxant-malzieu-ville",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 231579,
+      "transparence": false,
+      "sujet": {
+        "x": 26.6,
+        "y": 11.3,
+        "l": 69.5,
+        "h": 49.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        61,
+        38
+      ],
+      "cadrage_css": "61% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 9.6,
+        "bruit": 0.38,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8062c6988963639a",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "seance-massage-sportif-decortiquee.jpg",
+      "nom": "seance-massage-sportif-decortiquee",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 195420,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 15.5,
+        "l": 43.8,
+        "h": 38.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        45,
+        32
+      ],
+      "cadrage_css": "45% 32%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 14.9,
+        "bruit": 0.54,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0c89c06080080c9",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "seance-massage-sportif-decortiquee-2.jpg",
+      "nom": "seance-massage-sportif-decortiquee-2",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 286352,
+      "transparence": false,
+      "sujet": {
+        "x": 58.9,
+        "y": 0,
+        "l": 41.1,
+        "h": 40.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        82,
+        12
+      ],
+      "cadrage_css": "82% 12%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 12.4,
+        "bruit": 0.6,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c9cc7cf274b5f0c0",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "seance-massage-relaxant-decortiquee.jpg",
+      "nom": "seance-massage-relaxant-decortiquee",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 260083,
+      "transparence": false,
+      "sujet": {
+        "x": 26.8,
+        "y": 7.8,
+        "l": 41.4,
+        "h": 36.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        24
+      ],
+      "cadrage_css": "48% 24%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 10.6,
+        "bruit": 0.38,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0a66f23636761fdc",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "seance-drainage-decortiquee-etape.jpg",
+      "nom": "seance-drainage-decortiquee-etape",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 201458,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 19.4,
+        "l": 43.1,
+        "h": 37.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        36
+      ],
+      "cadrage_css": "60% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 13.8,
+        "bruit": 0.46,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ecee63636a7d5c5e",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "soins-massages-bien-etre.jpg",
+      "nom": "soins-massages-bien-etre",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 187195,
+      "transparence": false,
+      "sujet": {
+        "x": 14.9,
+        "y": 2.8,
+        "l": 85.1,
+        "h": 96.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        44
+      ],
+      "cadrage_css": "44% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 6.2,
+        "bruit": 0.34,
+        "compression": 1.88,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b3f6aeacb89080e0",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "recuperation-musculaire-preparation.jpg",
+      "nom": "recuperation-musculaire-preparation",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 233799,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 0,
+        "l": 27.9,
+        "h": 16.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        8
+      ],
+      "cadrage_css": "45% 8%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 8,
+        "bruit": 0.35,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c64fda3a1cc977d8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "recuperation-musculaire-preparation-2.jpg",
+      "nom": "recuperation-musculaire-preparation-2",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 247012,
+      "transparence": false,
+      "sujet": {
+        "x": 1.2,
+        "y": 0.1,
+        "l": 93.3,
+        "h": 76.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        23
+      ],
+      "cadrage_css": "50% 23%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.93
+        }
+      ],
+      "qualite": {
+        "nettete": 8.3,
+        "bruit": 0.45,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "63270b19d1e1c0d0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "qu-est-est-vraiment-2.jpg",
+      "nom": "qu-est-est-vraiment-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 901,
+      "ratio": "2.22",
+      "ratio_valeur": 2.22,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 233837,
+      "transparence": false,
+      "sujet": {
+        "x": 23.2,
+        "y": 3.5,
+        "l": 76.8,
+        "h": 96.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.51,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d1d2d29290c1c3d1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "lea-reyne.jpg",
+      "nom": "lea-reyne",
+      "drapeau": "autre",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 18605,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 27,
+        "l": 57.5,
+        "h": 53.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        53
+      ],
+      "cadrage_css": "52% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 53.8,
+        "bruit": 0.23,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "500 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Loza · ENTRE PIERRE ET PEAU",
+        "blocs": 2,
+        "surface": 14,
+        "details": [
+          {
+            "texte": "Loza",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENTRE PIERRE ET PEAU",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "08280e0c23233300",
+      "doublon_de": {
+        "fichier": "logo.png",
+        "type": "doublon",
+        "distance": 6,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "doublon de logo.png",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "massage-sportif-loza-pres.jpg",
+      "nom": "massage-sportif-loza-pres",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 710,
+      "ratio": "2.82",
+      "ratio_valeur": 2.817,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 254255,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 30.9,
+        "l": 25,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        50
+      ],
+      "cadrage_css": "39% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 61.5,
+        "bruit": 0.99,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "fcfc6c58f0e4c684",
+      "drapeaux": [
+        "lieu",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "bienfaits-massage-bien-etre.jpg",
+      "nom": "bienfaits-massage-bien-etre",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 899,
+      "ratio": "2.22",
+      "ratio_valeur": 2.225,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 205046,
+      "transparence": false,
+      "sujet": {
+        "x": 66.2,
+        "y": 39.8,
+        "l": 33,
+        "h": 60.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        83,
+        82
+      ],
+      "cadrage_css": "83% 82%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 13.9,
+        "bruit": 0.62,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9ff77133b1c07b7b",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    }
+  ]
+}

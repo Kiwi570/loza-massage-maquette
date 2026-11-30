@@ -1,0 +1,8 @@
+{
+  "validite": "6 mois",
+  "modes": [ { "cle": "h1", "libelle": "Massages d'1 h", "unite": 65 }, { "cle": "h1-30", "libelle": "Massages d'1 h 30", "unite": 95 } ],
+  "cartes": [
+    { "nombre": 3, "prix": { "h1": 180, "h1-30": 270 } },
+    { "nombre": 5, "prix": { "h1": 300, "h1-30": 450 } }
+  ]
+}

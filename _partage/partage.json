@@ -1,0 +1,210 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-kansa-1200.webp",
+      "poids": 39801,
+      "sujet": {
+        "x": 633,
+        "y": 71,
+        "l": 567,
+        "h": 559
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 25,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "lampe-1200.webp",
+      "poids": 38673,
+      "sujet": {
+        "x": 703,
+        "y": 195,
+        "l": 235,
+        "h": 284
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "lea-et-le-cabinet",
+      "langue": "fr",
+      "fichier": "assets/partage/lea-et-le-cabinet-fr.jpg",
+      "gabarit": "droite",
+      "image": "lea-portrait-1200.webp",
+      "poids": 46504,
+      "sujet": {
+        "x": 682,
+        "y": 0,
+        "l": 453,
+        "h": 446
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 74,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "offrir",
+      "langue": "fr",
+      "fichier": "assets/partage/offrir-fr.jpg",
+      "gabarit": "droite",
+      "image": "bon-cadeau-1600.webp",
+      "poids": 59071,
+      "sujet": {
+        "x": 635,
+        "y": 0,
+        "l": 531,
+        "h": 575
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 26,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "soins",
+      "langue": "fr",
+      "fichier": "assets/partage/soins-fr.jpg",
+      "gabarit": "droite",
+      "image": "pierres-dos-1200.webp",
+      "poids": 56040,
+      "sujet": {
+        "x": 767,
+        "y": 199,
+        "l": 141,
+        "h": 225
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 266,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

@@ -1,0 +1,1690 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Loza, entre pierre et peau",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "962e589777248928",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 8852,
+      "logo-480.webp": 21748
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Loza, entre pierre et peau\", sizes: '240px' })"
+  },
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Loza, massage bien-être depuis 2025",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ffa0cd9ce4fec4bc",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-clair-240.webp",
+      "logo-clair-480.webp"
+    ],
+    "poids": {
+      "logo-clair-240.webp": 9524,
+      "logo-clair-480.webp": 23782
+    },
+    "media": "c.media({ nom: 'logo-clair', alt: \"Loza, massage bien-être depuis 2025\", sizes: '240px' })"
+  },
+  "ouverture-kansa": {
+    "nom": "ouverture-kansa",
+    "source": "recu/seance-massage-kansa-wand.jpg",
+    "role": "galerie",
+    "alt": "Léa passe le Kansa Wand en cuivre sur le front d'une cliente, yeux fermés",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "aa1fab2e95fa3897",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "74% 74%"
+    },
+    "cadrage": "74% 78%",
+    "sujet": {
+      "x": 5.5,
+      "y": 26.8,
+      "l": 94.5,
+      "h": 73.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-kansa-480.webp",
+      "ouverture-kansa-800.webp",
+      "ouverture-kansa-1200.webp",
+      "ouverture-kansa-mobile-640.webp",
+      "ouverture-kansa-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-kansa-480.webp": 12816,
+      "ouverture-kansa-800.webp": 24602,
+      "ouverture-kansa-1200.webp": 43034,
+      "ouverture-kansa-mobile-640.webp": 16228,
+      "ouverture-kansa-mobile-1080.webp": 33572
+    },
+    "media": "c.media({ nom: 'ouverture-kansa', alt: \"Léa passe le Kansa Wand en cuivre sur le front d'une cliente, yeux fermés\", cadrage: '74% 78%', cadrageMobile: '74% 74%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "palo-santo": {
+    "nom": "palo-santo",
+    "source": "recu/palo-santo-feu.jpg",
+    "role": "galerie",
+    "alt": "Bâton de Palo Santo qui fume dans une coupelle, lumière de fin de journée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dda55c0270ece3d6",
+    "ratio": "1:1",
+    "largeurs": [
+      400,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 57%",
+    "sujet": {
+      "x": 27.9,
+      "y": 23.5,
+      "l": 36.8,
+      "h": 60.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "palo-santo-400.webp",
+      "palo-santo-640.webp",
+      "palo-santo-960.webp"
+    ],
+    "poids": {
+      "palo-santo-400.webp": 6270,
+      "palo-santo-640.webp": 13020,
+      "palo-santo-960.webp": 25858
+    },
+    "media": "c.media({ nom: 'palo-santo', alt: \"Bâton de Palo Santo qui fume dans une coupelle, lumière de fin de journée\", cadrage: '46% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "pierres-dos": {
+    "nom": "pierres-dos",
+    "source": "recu/massages-visage-corps.jpg",
+    "role": "galerie",
+    "alt": "Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "cd2f61f8ba9ae84d",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "40% 49%",
+    "sujet": {
+      "x": 27.9,
+      "y": 36.8,
+      "l": 23.5,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pierres-dos-480.webp",
+      "pierres-dos-800.webp",
+      "pierres-dos-1200.webp"
+    ],
+    "poids": {
+      "pierres-dos-480.webp": 21382,
+      "pierres-dos-800.webp": 44038,
+      "pierres-dos-1200.webp": 78910
+    },
+    "media": "c.media({ nom: 'pierres-dos', alt: \"Cinq pierres chaudes posées le long du dos, les mains de Léa de chaque côté\", cadrage: '40% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "lea-portrait": {
+    "nom": "lea-portrait",
+    "source": "recu/rencontre-fondatrice.jpg",
+    "role": "portrait",
+    "alt": "Portrait de Léa, praticienne de Loza Massage, dans son cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6f77ec1eb3740057",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "51% 34%",
+    "sujet": {
+      "x": 13.6,
+      "y": 5.6,
+      "l": 75.5,
+      "h": 53.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lea-portrait-480.webp",
+      "lea-portrait-800.webp",
+      "lea-portrait-1200.webp"
+    ],
+    "poids": {
+      "lea-portrait-480.webp": 16450,
+      "lea-portrait-800.webp": 32742,
+      "lea-portrait-1200.webp": 56456
+    },
+    "media": "c.media({ nom: 'lea-portrait', alt: \"Portrait de Léa, praticienne de Loza Massage, dans son cabinet\", cadrage: '51% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "lea-etirement": {
+    "nom": "lea-etirement",
+    "source": "recu/massages-visage-corps-2.jpg",
+    "role": "galerie",
+    "alt": "Léa étire la jambe d'un client devant le papier peint terrazzo du cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "179c90241b6cc07b",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "42% 28%",
+    "sujet": {
+      "x": 26.7,
+      "y": 16.5,
+      "l": 30.6,
+      "h": 26.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lea-etirement-480.webp",
+      "lea-etirement-800.webp",
+      "lea-etirement-1200.webp"
+    ],
+    "poids": {
+      "lea-etirement-480.webp": 40558,
+      "lea-etirement-800.webp": 76504,
+      "lea-etirement-1200.webp": 124980
+    },
+    "media": "c.media({ nom: 'lea-etirement', alt: \"Léa étire la jambe d'un client devant le papier peint terrazzo du cabinet\", cadrage: '42% 28%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "seance-accueil": {
+    "nom": "seance-accueil",
+    "source": "recu/experience-loza-massage-accueil-2.jpg",
+    "role": "galerie",
+    "alt": "Une cliente remplit le questionnaire d'accueil avant sa première séance",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a71bcb1ee6f51897",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 10.5,
+      "y": 5.8,
+      "l": 70.6,
+      "h": 85.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "seance-accueil-640.webp",
+      "seance-accueil-960.webp",
+      "seance-accueil-1600.webp"
+    ],
+    "poids": {
+      "seance-accueil-640.webp": 14382,
+      "seance-accueil-960.webp": 25692,
+      "seance-accueil-1600.webp": 53942
+    },
+    "media": "c.media({ nom: 'seance-accueil', alt: \"Une cliente remplit le questionnaire d'accueil avant sa première séance\", cadrage: '49% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "seance-soin": {
+    "nom": "seance-soin",
+    "source": "recu/massages-visage-corps-4.jpg",
+    "role": "galerie",
+    "alt": "Mains qui massent la cuisse, linge beige et plaid",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9eea099636950f61",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "45% 47%",
+    "sujet": {
+      "x": 0.2,
+      "y": 22.4,
+      "l": 92.1,
+      "h": 63.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "seance-soin-480.webp",
+      "seance-soin-800.webp",
+      "seance-soin-1200.webp"
+    ],
+    "poids": {
+      "seance-soin-480.webp": 22102,
+      "seance-soin-800.webp": 44960,
+      "seance-soin-1200.webp": 75624
+    },
+    "media": "c.media({ nom: 'seance-soin', alt: \"Mains qui massent la cuisse, linge beige et plaid\", cadrage: '45% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "lampe": {
+    "nom": "lampe",
+    "source": "recu/lieu-imagine-ressource-corps.jpg",
+    "role": "galerie",
+    "alt": "Lampe allumée sur la table de chevet du cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ba8dafa8d079d133",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "38% 42%"
+    },
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 17.2,
+      "y": 37.6,
+      "l": 39.2,
+      "h": 31.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lampe-480.webp",
+      "lampe-800.webp",
+      "lampe-1200.webp",
+      "lampe-mobile-640.webp",
+      "lampe-mobile-1080.webp"
+    ],
+    "poids": {
+      "lampe-480.webp": 11258,
+      "lampe-800.webp": 23748,
+      "lampe-1200.webp": 43782,
+      "lampe-mobile-640.webp": 16112,
+      "lampe-mobile-1080.webp": 35142
+    },
+    "media": "c.media({ nom: 'lampe', alt: \"Lampe allumée sur la table de chevet du cabinet\", cadrage: '38% 50%', cadrageMobile: '38% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "theiere": {
+    "nom": "theiere",
+    "source": "recu/carte-cadeau-vous-attends.jpg",
+    "role": "galerie",
+    "alt": "Théière et carafe d'eau sur un guéridon, pour le temps calme après la séance",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "80c764790863ed97",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "46% 53%",
+    "sujet": {
+      "x": 9,
+      "y": 36.6,
+      "l": 84.5,
+      "h": 44.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "theiere-480.webp",
+      "theiere-800.webp"
+    ],
+    "poids": {
+      "theiere-480.webp": 29758,
+      "theiere-800.webp": 56708
+    },
+    "media": "c.media({ nom: 'theiere', alt: \"Théière et carafe d'eau sur un guéridon, pour le temps calme après la séance\", cadrage: '46% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "bon-cadeau": {
+    "nom": "bon-cadeau",
+    "source": "recu/decouvrez-cures-formules.jpg",
+    "role": "galerie",
+    "alt": "Bon cadeau Loza Massage posé entre deux bougies allumées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aa49dc92c9eb4e08",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "51% 44%",
+    "sujet": {
+      "x": 29.3,
+      "y": 0,
+      "l": 56.2,
+      "h": 91.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bon-cadeau-640.webp",
+      "bon-cadeau-960.webp",
+      "bon-cadeau-1600.webp",
+      "bon-cadeau-mobile-640.webp",
+      "bon-cadeau-mobile-1080.webp"
+    ],
+    "poids": {
+      "bon-cadeau-640.webp": 19298,
+      "bon-cadeau-960.webp": 33338,
+      "bon-cadeau-1600.webp": 71990,
+      "bon-cadeau-mobile-640.webp": 36400,
+      "bon-cadeau-mobile-1080.webp": 79618
+    },
+    "media": "c.media({ nom: 'bon-cadeau', alt: \"Bon cadeau Loza Massage posé entre deux bougies allumées\", cadrage: '51% 44%', cadrageMobile: '50% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "lea-coffret": {
+    "nom": "lea-coffret",
+    "source": "recu/experience-loza-massage-accueil.jpg",
+    "role": "galerie",
+    "alt": "Léa ouvre un coffret au cabinet, en souriant",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1bdbc4d22ad22584",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "90% 16%",
+    "sujet": {
+      "x": 67.3,
+      "y": 0,
+      "l": 32.7,
+      "h": 40
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lea-coffret-480.webp",
+      "lea-coffret-800.webp"
+    ],
+    "poids": {
+      "lea-coffret-480.webp": 14888,
+      "lea-coffret-800.webp": 27736
+    },
+    "media": "c.media({ nom: 'lea-coffret', alt: \"Léa ouvre un coffret au cabinet, en souriant\", cadrage: '90% 16%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "soin-relaxant": {
+    "nom": "soin-relaxant",
+    "source": "recu/massage-relaxant-malzieu-ville.jpg",
+    "role": "galerie",
+    "alt": "Massage du cuir chevelu, la cliente allongée, yeux fermés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "be7c1e631776e7a3",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "61% 38%",
+    "sujet": {
+      "x": 26.6,
+      "y": 11.3,
+      "l": 69.5,
+      "h": 49.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soin-relaxant-480.webp",
+      "soin-relaxant-800.webp",
+      "soin-relaxant-1200.webp"
+    ],
+    "poids": {
+      "soin-relaxant-480.webp": 20264,
+      "soin-relaxant-800.webp": 40602,
+      "soin-relaxant-1200.webp": 68600
+    },
+    "media": "c.media({ nom: 'soin-relaxant', alt: \"Massage du cuir chevelu, la cliente allongée, yeux fermés\", cadrage: '61% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "soin-sportif": {
+    "nom": "soin-sportif",
+    "source": "recu/seance-massage-relaxant-decortiquee.jpg",
+    "role": "galerie",
+    "alt": "Léa travaille la jambe pliée d'un client, serviette sur l'épaule",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8b43ed9e2582791b",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "48% 24%",
+    "sujet": {
+      "x": 26.8,
+      "y": 7.8,
+      "l": 41.4,
+      "h": 36.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soin-sportif-480.webp",
+      "soin-sportif-800.webp",
+      "soin-sportif-1200.webp"
+    ],
+    "poids": {
+      "soin-sportif-480.webp": 29086,
+      "soin-sportif-800.webp": 54514,
+      "soin-sportif-1200.webp": 90366
+    },
+    "media": "c.media({ nom: 'soin-sportif', alt: \"Léa travaille la jambe pliée d'un client, serviette sur l'épaule\", cadrage: '48% 24%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "soin-kansa": {
+    "nom": "soin-kansa",
+    "source": "recu/massages-visage-corps-3.jpg",
+    "role": "galerie",
+    "alt": "Kansa Wand en bois et cuivre posé sur le front, l'autre main sur la tempe",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b4b7997f1a2fa6ac",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "59% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soin-kansa-480.webp",
+      "soin-kansa-800.webp",
+      "soin-kansa-1200.webp"
+    ],
+    "poids": {
+      "soin-kansa-480.webp": 16072,
+      "soin-kansa-800.webp": 30150,
+      "soin-kansa-1200.webp": 52792
+    },
+    "media": "c.media({ nom: 'soin-kansa', alt: \"Kansa Wand en bois et cuivre posé sur le front, l'autre main sur la tempe\", cadrage: '59% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "soin-drainage": {
+    "nom": "soin-drainage",
+    "source": "recu/massages-visage-corps-5.jpg",
+    "role": "galerie",
+    "alt": "Léa tient la main et le bras d'une cliente, gestes lents et légers",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aa1e27340ded07da",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "35% 6%",
+    "sujet": {
+      "x": 15.7,
+      "y": 0,
+      "l": 38.1,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "soin-drainage-480.webp",
+      "soin-drainage-800.webp",
+      "soin-drainage-1200.webp"
+    ],
+    "poids": {
+      "soin-drainage-480.webp": 32100,
+      "soin-drainage-800.webp": 59940,
+      "soin-drainage-1200.webp": 98436
+    },
+    "media": "c.media({ nom: 'soin-drainage', alt: \"Léa tient la main et le bras d'une cliente, gestes lents et légers\", cadrage: '35% 6%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "lea-echange": {
+    "nom": "lea-echange",
+    "source": "recu/seance-drainage-decortiquee-etape.jpg",
+    "role": "galerie",
+    "alt": "Léa explique le déroulé d'une séance, assise à son bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bdf6dd3f32b7e38e",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "60% 36%",
+    "sujet": {
+      "x": 38.2,
+      "y": 19.4,
+      "l": 43.1,
+      "h": 37.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lea-echange-480.webp",
+      "lea-echange-800.webp"
+    ],
+    "poids": {
+      "lea-echange-480.webp": 18840,
+      "lea-echange-800.webp": 36372
+    },
+    "media": "c.media({ nom: 'lea-echange', alt: \"Léa explique le déroulé d'une séance, assise à son bureau\", cadrage: '60% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "lea-mains": {
+    "nom": "lea-mains",
+    "source": "recu/recuperation-musculaire-preparation.jpg",
+    "role": "galerie",
+    "alt": "Mains de Léa sur le mollet, avant-bras tatoués",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "50786a46d7795230",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 8%",
+    "sujet": {
+      "x": 30.9,
+      "y": 0,
+      "l": 27.9,
+      "h": 16.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lea-mains-480.webp",
+      "lea-mains-800.webp"
+    ],
+    "poids": {
+      "lea-mains-480.webp": 24230,
+      "lea-mains-800.webp": 46570
+    },
+    "media": "c.media({ nom: 'lea-mains', alt: \"Mains de Léa sur le mollet, avant-bras tatoués\", cadrage: '45% 8%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "brosse": {
+    "nom": "brosse",
+    "source": "recu/cabinet-loza-massage-malzieu.jpg",
+    "role": "vignette",
+    "alt": "Brosse de soin posée sur un drap blanc, ombres de feuillage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b466e2d1af415674",
+    "ratio": "2:3",
+    "largeurs": [
+      400,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 18.3,
+      "y": 33.8,
+      "l": 65.5,
+      "h": 34.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "brosse-400.webp",
+      "brosse-640.webp"
+    ],
+    "poids": {
+      "brosse-400.webp": 15486,
+      "brosse-640.webp": 31070
+    },
+    "media": "c.media({ nom: 'brosse', alt: \"Brosse de soin posée sur un drap blanc, ombres de feuillage\", cadrage: '48% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "grok/pierres-appel": {
+    "nom": "grok/pierres-appel",
+    "source": "recu/grok/pierres-appel.jpg",
+    "role": "section-fond",
+    "alt": "Pierres de basalte chaudes sur un linge de lin, une fine vapeur",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "ce5f7daf5441a64f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "42% 75%"
+    },
+    "cadrage": "59% 69%",
+    "sujet": {
+      "x": 31.3,
+      "y": 38.9,
+      "l": 65.6,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.76,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pierres-appel-640.webp",
+      "grok/pierres-appel-1280.webp",
+      "grok/pierres-appel-1920.webp",
+      "grok/pierres-appel-2560.webp",
+      "grok/pierres-appel-mobile-640.webp",
+      "grok/pierres-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/pierres-appel-640.webp": 17984,
+      "grok/pierres-appel-1280.webp": 62294,
+      "grok/pierres-appel-1920.webp": 104406,
+      "grok/pierres-appel-2560.webp": 146458,
+      "grok/pierres-appel-mobile-640.webp": 49382,
+      "grok/pierres-appel-mobile-1080.webp": 108084
+    },
+    "media": "c.media({ nom: 'grok/pierres-appel', alt: \"Pierres de basalte chaudes sur un linge de lin, une fine vapeur\", cadrage: '59% 69%', cadrageMobile: '42% 75%', sizes: '100vw' })"
+  },
+  "grok/pierres-formules": {
+    "nom": "grok/pierres-formules",
+    "source": "recu/grok/pierres-formules.jpg",
+    "role": "produit",
+    "alt": "Cinq galets de basalte empilés sur un lin couleur sable",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "6b6001379798693d",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 13.6,
+      "y": 11.3,
+      "l": 54.5,
+      "h": 63.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/pierres-formules-480.webp",
+      "grok/pierres-formules-800.webp"
+    ],
+    "poids": {
+      "grok/pierres-formules-480.webp": 59208,
+      "grok/pierres-formules-800.webp": 155840
+    },
+    "media": "c.media({ nom: 'grok/pierres-formules', alt: \"Cinq galets de basalte empilés sur un lin couleur sable\", cadrage: '43% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "grok/margeride": {
+    "nom": "grok/margeride",
+    "source": "recu/grok/margeride.jpg",
+    "role": "section-fond",
+    "alt": "Plateau de granit en fin d'automne, rochers ronds et pins dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6312c28d845fb909",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 52%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/margeride-640.webp",
+      "grok/margeride-1280.webp",
+      "grok/margeride-1920.webp",
+      "grok/margeride-2560.webp",
+      "grok/margeride-mobile-640.webp",
+      "grok/margeride-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/margeride-640.webp": 25722,
+      "grok/margeride-1280.webp": 79840,
+      "grok/margeride-1920.webp": 134498,
+      "grok/margeride-2560.webp": 188116,
+      "grok/margeride-mobile-640.webp": 93212,
+      "grok/margeride-mobile-1080.webp": 207758
+    },
+    "media": "c.media({ nom: 'grok/margeride', alt: \"Plateau de granit en fin d'automne, rochers ronds et pins dans la brume\", cadrageMobile: '49% 52%', sizes: '100vw' })"
+  },
+  "grok/galet-404": {
+    "nom": "grok/galet-404",
+    "source": "recu/grok/galet-404.jpg",
+    "role": "section-fond",
+    "alt": "Un galet noir seul sur un grand drap de lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fa6ad862b465e6e5",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 61%"
+    },
+    "cadrage": "52% 53%",
+    "sujet": {
+      "x": 31.8,
+      "y": 40,
+      "l": 40.9,
+      "h": 26.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.69,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/galet-404-480.webp",
+      "grok/galet-404-800.webp",
+      "grok/galet-404-1200.webp",
+      "grok/galet-404-mobile-640.webp",
+      "grok/galet-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/galet-404-480.webp": 38944,
+      "grok/galet-404-800.webp": 106096,
+      "grok/galet-404-1200.webp": 184604,
+      "grok/galet-404-mobile-640.webp": 81018,
+      "grok/galet-404-mobile-1080.webp": 168416
+    },
+    "media": "c.media({ nom: 'grok/galet-404', alt: \"Un galet noir seul sur un grand drap de lin\", cadrage: '52% 53%', cadrageMobile: '50% 61%', sizes: '100vw' })"
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/contact-fr.jpg",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/lea-et-le-cabinet-fr.jpg",
+      "etape": "fichiers",
+      "page": "lea-et-le-cabinet.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/offrir-fr.jpg",
+      "etape": "fichiers",
+      "page": "offrir.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/soins-fr.jpg",
+      "etape": "fichiers",
+      "page": "soins.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > p.trf__prix:nth-of-type(1) > span.trf__montant:nth-of-type(1) « 180 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > h3.trf__nom « 3 massages »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > p.trf__prix:nth-of-type(1) > span.trf__montant:nth-of-type(1) « 300 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > h3.trf__nom « 5 massages »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansWebgl",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 sansWebgl",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > span.trf__tampon « CHOISIE »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > h3.trf__nom « 3 massages »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > span.trf__tampon « CHOISIE »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > h3.trf__nom « 5 massages »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte > p.ouv-actions.ouv-anime:nth-of-type(2) > a.bouton:nth-of-type(1) « Revenir à l'accueil »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte > p.ouv-info:nth-of-type(3) « 06 69 27 34 38 · 48140 Le Malzieu-Ville »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/lea-et-le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/lea-et-le-cabinet",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.7 px",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.ccq__carte > div.ccq__carte-haut:nth-of-type(1) > span.ccq__noms:nth-of-type(2) > span.ccq__maison:nth-of-type(2) « Loza Massage »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "38 × 44 px",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Offrir »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.eventail > li.eventail-carte:nth-of-type(5) > a > span.eventail-nom:nth-of-type(1) « Pierres chaudes »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ul.eventail > li.eventail-carte:nth-of-type(4) > a > span.eventail-nom:nth-of-type(1) « Kansa Wand »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.eventail > li.eventail-carte:nth-of-type(5) > a > span.eventail-prix:nth-of-type(2) « dès 135 € »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ul.eventail > li.eventail-carte:nth-of-type(5) > a > span.eventail-nom:nth-of-type(1) « Pierres chaudes »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#relaxant > div.conteneur.soin-grille > div.soin-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « 01 · RELAXANT »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#relaxant > div.conteneur.soin-grille > div.soin-visuel:nth-of-type(1) > span.soin-galet-num « 01 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#drainage > div.conteneur.soin-grille > div.soin-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « 03 · DRAINAGE »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#drainage > div.conteneur.soin-grille > div.soin-visuel:nth-of-type(1) > span.soin-galet-num « 03 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#pierres > div.conteneur.soin-grille > div.soin-texte:nth-of-type(2) > p.surtitre:nth-of-type(1) « 05 · PIERRES CHAUDES »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#pierres > div.conteneur.soin-grille > div.soin-visuel:nth-of-type(1) > span.soin-galet-num « 05 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > p.trf__prix:nth-of-type(1) > span.trf__montant:nth-of-type(1) « 180 »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > h3.trf__nom « 3 massages »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > p.trf__prix:nth-of-type(1) > span.trf__montant:nth-of-type(1) « 300 »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > h3.trf__nom « 5 massages »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 44 px",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Offrir »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.formules-tete:nth-of-type(1) > div.cure > p.cure-prix:nth-of-type(2) > span « 6 séances d'1 h »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.formules-tete:nth-of-type(1) > div.cure > p.cure-prix:nth-of-type(2) > strong « 390 € »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > span.trf__tampon « CHOISIE »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(1) > h3.trf__nom « 3 massages »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > span.trf__tampon « CHOISIE »",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div#formules-cartes > ul.trf__grille > li.trf__formule.est-vu:nth-of-type(2) > h3.trf__nom « 5 massages »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "clearProps « all »",
+      "detail": "assets/js/modules/carte-cadeau-qui-se-compose.js : efface aussi les variables CSS posées dans le HTML ; nommer les propriétés (clearProps: 'transform,opacity')",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.formules-grille > div.formules-tete:nth-of-type(1) > figure.media.formules-image > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#reserver > div.appel-fond:nth-of-type(1) > figure.media.appel-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.lea-grille > div.lea-texte:nth-of-type(2) > blockquote.citation > p « « J'avais envie de revenir à l'essentiel, au conta »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansWebgl",
+      "selecteur": "section#formules-section « FORMULES Revenir, souvent. Une carte de 3 ou 5 mas »",
+      "lieux": [
+        "390×844 sansWebgl",
+        "390×844 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.introuvable-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ecrire « ÉCRIRE Un message pour Léa. Une question sur un so »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "1366×768 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#venir > figure.media.venir-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "lea-echange (3/5, 78 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/lea-et-le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.parcours-visuel:nth-of-type(2) > figure.media.parcours-photo > picture > img « Léa explique le déroulé d'une séance, assise à son »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "lea-mains (3/5, 58 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/lea-et-le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.facon-grille > figure.media.facon-photo > picture > img « Mains de Léa sur le mollet, avant-bras tatoués »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/lea-et-le-cabinet",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.parcours-grille > div.parcours-visuel:nth-of-type(2) > blockquote.citation.citation--carte > p « « J'avais envie de revenir à l'essentiel, au conta »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#questions « QUESTIONS Ce qu'on demande souvent. Combien de tem »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "lea-coffret (3/5, 78 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.etapes-grille > figure.media.etapes-photo > picture > img « Léa ouvre un coffret au cabinet, en souriant »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "lea-coffret (3/5, 41 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/offrir",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.etapes-grille > figure.media.etapes-photo > picture > img « Léa ouvre un coffret au cabinet, en souriant »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#formules « FORMULES ET CURE Une carte de massages, valable 6  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "soin-drainage (3/5, 58 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.soin-visuel:nth-of-type(1) > figure.media.soin-photo > picture > img « Léa tient la main et le bras d'une cliente, gestes »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "brosse (3/5, 78 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.precautions-grille > figure.media.precautions-photo > picture > img « Brosse de soin posée sur un drap blanc, ombres de  »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/soins",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut « Cinq massages, une carte courte. Réserver une séan »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 67 ms (différence 30 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/soins",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (13.3 %), voir comparaisons/rechargement-lea-et-le-cabinet-*.png",
+      "etape": "parcours",
+      "page": "/lea-et-le-cabinet",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 36,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 10,
+    "souris immobile": 5,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 5 étape(s) notée(s), 45 min de travail pour 115 min de budget, 2 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /contact, /lea-et-le-cabinet, /offrir, /soins.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2864 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2826 ms depuis le premier octet",
+    "Ouverture /lea-et-le-cabinet (1366×768) : 2854 ms depuis le premier octet",
+    "Ouverture /offrir (1366×768) : 2847 ms depuis le premier octet",
+    "Ouverture /soins (1366×768) : 2889 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2842 ms depuis le premier octet",
+    "film de l'ouverture / 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (390×844) : 2819 ms depuis le premier octet",
+    "Ouverture /lea-et-le-cabinet (390×844) : 2837 ms depuis le premier octet",
+    "Ouverture /offrir (390×844) : 2842 ms depuis le premier octet",
+    "Ouverture /soins (390×844) : 2896 ms depuis le premier octet",
+    "Bords de l’écran : 479 images d’intro, 29 de voile et 173 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /lea-et-le-cabinet : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /offrir : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /soins : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 391, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 173, tâche la plus longue 0 ms",
+    "Fluidité /lea-et-le-cabinet 1366×768 (molette) : 0 % d'images lentes sur 239, tâche la plus longue 0 ms",
+    "Fluidité /offrir 1366×768 (molette) : 0 % d'images lentes sur 232, tâche la plus longue 0 ms",
+    "Fluidité /soins 1366×768 (molette) : 0 % d'images lentes sur 428, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1419, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1380, tâche la plus longue 0 ms",
+    "Fluidité /lea-et-le-cabinet 390×844 (doigt) : 0 % d'images lentes sur 1424, tâche la plus longue 0 ms",
+    "Fluidité /offrir 390×844 (doigt) : 0 % d'images lentes sur 1417, tâche la plus longue 0 ms",
+    "Fluidité /soins 390×844 (doigt) : 0 % d'images lentes sur 1417, tâche la plus longue 0 ms",
+    "Vitesse / : 0.39 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.33 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /lea-et-le-cabinet : 0.33 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /offrir : 0.32 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /soins : 0.47 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

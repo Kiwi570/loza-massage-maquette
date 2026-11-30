@@ -1,0 +1,24 @@
+{
+  "nom": "Entre pierre et peau",
+  "client": "Loza Massage",
+  "ambiance": "calm, warm and intimate",
+  "palette": "warm linen cream, sand beige, caramel brown and deep charcoal",
+  "lumiere": "soft warm low light from the side",
+  "matieres": "raw linen, smooth stone and light wood",
+  "saison": "a late autumn afternoon",
+  "lieu": "the quiet uplands of central France",
+  "sujet": "smooth black basalt massage stones",
+  "palette_site": {
+    "fond": "#F6EFE6",
+    "second": "#EBDDCB",
+    "sombre": "#2A201A",
+    "accent": "#8E5726",
+    "motTitre": "#986028",
+    "texte": "#2A201A"
+  },
+  "polices": {
+    "titres": "Instrument Serif",
+    "texte": "Jost",
+    "main": "Caveat"
+  }
+}

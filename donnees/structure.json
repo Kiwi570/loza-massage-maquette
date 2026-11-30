@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Loza Massage",
+  "description": "Cabinet de massages bien-être au Malzieu-Ville (Lozère) : relaxant, sportif, drainage lymphatique, Kansa Wand et pierres chaudes.",
+  "telephone": "+33 6 69 27 34 38",
+  "email": "contact@lozamassage.fr",
+  "address": { "@type": "PostalAddress", "streetAddress": "25 avenue Pierre Rousset", "postalCode": "48140", "addressLocality": "Le Malzieu-Ville", "addressRegion": "Lozère", "addressCountry": "FR" },
+  "founder": { "@type": "Person", "name": "Léa" },
+  "priceRange": "65 € – 135 €",
+  "sameAs": ["https://www.instagram.com/loza_massage/", "https://www.facebook.com/profile.php?id=61584792073398"]
+}

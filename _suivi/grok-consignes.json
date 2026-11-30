@@ -1,0 +1,86 @@
+{
+  "client": "Loza Massage",
+  "activite": "bien-être",
+  "direction": "Entre pierre et peau",
+  "date": "2026-11-26T13:25:17.922Z",
+  "images": [
+    {
+      "nom": "grok/pierres-appel",
+      "fichier": "pierres-appel.jpg",
+      "page": "Accueil et toutes les pages",
+      "emplacement": "appel final (fond) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Close view of seven smooth matte black basalt massage stones laid in a gentle curve on a folded raw linen towel, a thin wisp of steam rising from the warm stones, a small sprig of dried olive leaves beside them, deep warm shadows all around the stones, plain dark background, low golden lamp light. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pierres-appel",
+      "fichier": "pierres-appel-mobile.jpg",
+      "page": "Accueil et toutes les pages",
+      "emplacement": "appel final (fond) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Close view of seven smooth matte black basalt massage stones laid in a gentle curve on a folded raw linen towel, a thin wisp of steam rising from the warm stones, a small sprig of dried olive leaves beside them, deep warm shadows all around the stones, plain dark background, low golden lamp light. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/pierres-formules",
+      "fichier": "pierres-formules.jpg",
+      "page": "Accueil et Les soins",
+      "emplacement": "formules (cartes de 3 ou 5 massages)",
+      "role": "produit",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of five smooth matte black basalt stones of decreasing size stacked into a small balanced cairn on sand-colored raw linen, soft warm side light from the left, gentle shadows, generous calm empty linen all around. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/margeride",
+      "fichier": "margeride.jpg",
+      "page": "Contact",
+      "emplacement": "venir au cabinet (bandeau) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "View of a high granite plateau of central France in late autumn: rounded grey granite boulders scattered in tawny golden grass, dark scots pine woods on gentle rolling hills, soft mist lying in the low hollows, pale warm evening sky, quiet and empty, only gentle rolling uplands: no alpine peaks, no lake, no sea, no village, no road, no tropical vegetation, no linen, no massage stones. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/margeride",
+      "fichier": "margeride-mobile.jpg",
+      "page": "Contact",
+      "emplacement": "venir au cabinet (bandeau) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "View of a high granite plateau of central France in late autumn: rounded grey granite boulders scattered in tawny golden grass, dark scots pine woods on gentle rolling hills, soft mist lying in the low hollows, pale warm evening sky, quiet and empty, only gentle rolling uplands: no alpine peaks, no lake, no sea, no village, no road, no tropical vegetation, no linen, no massage stones. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/galet-404",
+      "fichier": "galet-404.jpg",
+      "page": "404",
+      "emplacement": "image de la page introuvable",
+      "role": "section-fond",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single smooth matte black basalt pebble resting alone on a wide pale linen sheet, one dried olive leaf beside it, soft warm window light from the left, a lot of calm empty space around it, minimal and peaceful. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and intimate mood, palette of warm linen cream, sand beige, caramel brown and deep charcoal, soft warm low light from the side, tactile raw linen, smooth stone and light wood, set in the quiet uplands of central France on a late autumn afternoon, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
